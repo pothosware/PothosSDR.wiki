@@ -2,7 +2,10 @@
 Pothos SDR development environment
 ==============================================================
 
-The Pothos SDR development environment makes it easy for Windows users to start exploring and developing in the exciting ecosystem of software-defined radio. The development environment is a single zip file with pre-built binaries for Pothos, GNU Radio toolkit, Soapy SDR, hardware drivers, and dependencies.
+The Pothos SDR development environment makes it easy for Windows users
+to start exploring and developing in the exciting ecosystem of software-defined radio.
+The development environment is a single zip file with pre-built binaries
+for Pothos, GNU Radio toolkit, Soapy SDR, hardware drivers, and dependencies.
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Supported hardware
@@ -53,14 +56,28 @@ or configuring network interfaces, depending upon your device's PC interface.
 Since its not possible to document the instructions for every device and every driver here,
 we recommend following the instructions from the manufacturer's website or the device driver's home page.
 
-**Notes for USB devices:** USB-based SDR devices typically use libusb. The first thing to do for a USB device is to make it available under libusb using `Zadig`_. Simply attach your SDR device via USB and run Zadig on every unrecognized device. A copy of Zadig is included in the root of the development environment.
+**Notes for USB devices:** USB-based SDR devices typically use libusb.
+The first thing to do for a USB device is to make it available under libusb using `Zadig`_.
+Simply attach your SDR device via USB and run Zadig on every unrecognized device.
+A copy of Zadig is included in the root of the development environment.
 
 .. _`Zadig`: http://zadig.akeo.ie/
 
-**Note:** Standard command line utilities included with your device's driver package will be available in C:\\PothosSDR\\bin
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/zadig_use.png
 
-TODO image of rtl util
+Standard command line utilities that are included with your device's driver package will be available in C:\\PothosSDR\\bin
+In the example below, we use rtl_eeprom.exe to demonstrate that the RTL device can be detected and communicated with through its device driver.
 
-Next, we will confirm that Soapy SDR can find your device on the system. If Soapy SDR can locate the device, then it will be usable within Pothos through the SDR source and sink blocks. Once you have installed the device's system drivers or configured the network interface appropriately (as per the manufacturer instructions), then you should be able to get the Soapy SDR command line utility to locate the device. SoapySDRUtil --find
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/rtl_eeprom.png
 
-TODO image of Soapy find
+Next, we will confirm that Soapy SDR can find your device on the system.
+If Soapy SDR can locate the device, then it will be usable within Pothos through the SDR source and sink blocks.
+Once you have installed the device's system drivers or configured the network interface appropriately (as per the manufacturer instructions),
+then you should be able to get the Soapy SDR command line utility to locate the device via the SoapySDRUtil.exe application.
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/soapy_find.png
+
+Once the device can be found on the system through the SoapySDRUtil.exe,
+it can be instantiated using the same discovered key/value identifiers:
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/soapy_make.png
