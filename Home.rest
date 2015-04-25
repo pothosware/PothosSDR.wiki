@@ -130,9 +130,10 @@ If this is the only SDR device on the system, then empty brackets "{}" will suff
 After instantiating, configuring, and connecting both blocks,
 right click on the editor and select "Insert graph widgets" to insert the plotter.
 Then click "Activate topology" in the toolbar or menu to visualize the spectrum.
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/simple_plotter.png
+
 **Recommended reading:** We recommended reading the `Pothos GUI tutorial`_ to learn
 about instantiating and connecting blocks, inserting graphical widgets, and much more.
 
 .. _`Pothos GUI tutorial`: https://github.com/pothosware/pothos-gui/wiki/Tutorial
-
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/simple_plotter.png
