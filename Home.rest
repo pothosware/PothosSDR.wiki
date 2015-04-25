@@ -1,0 +1,29 @@
+==============================================================
+Pothos SDR development environment
+==============================================================
+
+The Pothos SDR development environment makes it easy for Windows users to start exploring and developing in the exciting ecosystem of software-defined radio. The development environment is a single zip file with pre-built binaries for Pothos, GNU Radio toolkit, Soapy SDR, hardware drivers, and dependencies.
+
+Currently available hardware support:
+
+* rtl sdr
+* bladeRF
+* hackRF
+* usrp
+
+Additional hardware drivers can be included if there is windows support.
+Please `Contact us`_ about your hardware if you are interested.
+
+.. _`Contact us`: https://github.com/pothosware/pothos/wiki/Support
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Download and install
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Recognizing your device
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+USB devices typically use libusb. The first thing to do for a USB device is to make it available under libusb using `Zadig`_. Simply attach your SDR device via USB and run Zadig on every unrecognized device. A copy of Zadig is included in the root of the development environment.
+
+.. _`Zadig`: http://zadig.akeo.ie/
