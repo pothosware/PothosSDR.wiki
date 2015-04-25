@@ -24,12 +24,16 @@ Please `Contact us`_ about your hardware if you are interested.
 Download and install
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-**Download:**
+################
+Download
+################
 Grab the most recent copy of PothosSDR.zip from the `Downloads page`_.
 
 .. _`Downloads page`: http://downloads.myriadrf.org/builds/test/
 
-**Unpack:**
+################
+Unpack
+################
 The zip file contains a directory named PothosSDR.
 This directory must be unpacked to the root of the C:\\ drive.
 The development files must be located **exactly in C:\\PothosSDR**
