@@ -98,3 +98,32 @@ Once the device can be found on the system through the SoapySDRUtil.exe,
 it can be instantiated using the same discovered key/value identifiers:
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/soapy_make.png
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Launch Pothos GUI
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Lets get started by visualizing sample data from the SDR device!
+
+At the root of the SDR development environment, there is a launcher shortcut for Pothos GUI.
+To launch Pothos GUI, open C:\\PothosSDR in the windows explorer and double click on the PothosGui.exe launcher:
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/pothos_launch.png
+
+To visualize spectrum, we will the SDR source block for collecting samples,
+and the Spectrogram plotter for visualizing the sample stream.
+Locate these blocks in the block tree using the search feature,
+drag and drop them into the editor, and connect the source to the plotter.
+
+Before continuing, the SDR source block must be configured.
+Double click on the source block, and enter the desired device arguments,
+sample rate, gain, and tune frequency.
+Device arguments are key/value pairs used to identify a specific device.
+If this is the only SDR device on the system, then empty brackets "{}" will suffice.
+
+**Recommended reading:** We recommended reading the `Pothos GUI tutorial` to learn
+about instantiating and connecting blocks, inserting graphical widgets, and much more.
+
+.. _`Pothos GUI tutorial`: https://github.com/pothosware/pothos-gui/wiki/Tutorial
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/simple_plotter.png
