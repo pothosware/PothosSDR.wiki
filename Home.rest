@@ -24,21 +24,22 @@ Please `Contact us`_ about your hardware if you are interested.
 Download and install
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-################
-Download
-################
-Grab the most recent copy of PothosSDR.zip from the `Downloads page`_.
+* Grab the most recent copy of PothosSDR.zip from the `Downloads page`_.
+
+* The zip file contains a directory named PothosSDR.
+  This directory must be unpacked to the root of the C:\\ drive.
+  The development files must be located **exactly in C:\\PothosSDR**
+  because many of the software packages are compiled with hard-coded paths
+  for locating plugin modules.
+
+* In order to use command line utilities (an optional step),
+  users should add the directory C:\\PothosSDR\\bin to the system PATH.
+  See instructions for `editing the PATH environment variable`_,
+  or use a tool like `RapidEE`_.
 
 .. _`Downloads page`: http://downloads.myriadrf.org/builds/test/
-
-################
-Unpack
-################
-The zip file contains a directory named PothosSDR.
-This directory must be unpacked to the root of the C:\\ drive.
-The development files must be located **exactly in C:\\PothosSDR**
-because many of the software packages are compiled with hard-coded paths
-for locating plugin modules.
+.. _`editing the PATH environment variable`: http://www.computerhope.com/issues/ch000549.htm
+.. _`RapidEE`: http://www.rapidee.com/en/about
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Recognizing your device
