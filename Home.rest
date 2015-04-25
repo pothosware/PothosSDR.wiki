@@ -8,17 +8,29 @@ The development environment is a single zip file with pre-built binaries
 for Pothos, GNU Radio toolkit, Soapy SDR, hardware drivers, and dependencies.
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Supported hardware
+Available software
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Currently available hardware support:
+* `Pothos data-flow framework`_
+* `Pothos development GUI`_
+* `Pothos display widgets`_
+* `Poco C++ libraries`_
+* `GNU Radio processing blocks`_
+* `Soapy SDR abstraction library`_
+* `RTL SDR device driver`_
 
-* rtl sdr
-* bladeRF
-* hackRF
-* usrp
+.. _`Pothos data-flow framework`: https://github.com/pothosware/pothos/wiki
+.. _`Pothos development GUI`: https://github.com/pothosware/pothos-gui/wiki
+.. _`Pothos display widgets`: https://github.com/pothosware/pothos-widgets/wiki
+.. _`Poco C++ libraries`: http://pocoproject.org/
+.. _`Soapy SDR abstraction library`: https://github.com/pothosware/SoapySDR/wiki
+.. _`GNU Radio processing blocks`: https://github.com/pothosware/gnuradio/wiki
+.. _`RTL SDR device driver`: http://sdr.osmocom.org/trac/wiki/rtl-sdr
+.. _`Blade RF device driver`: https://github.com/Nuand/bladeRF/wiki
+.. _`Hack RF device driver`: https://github.com/mossmann/hackrf/wiki
+.. _`USRP device driver`: https://github.com/EttusResearch/uhd/wiki
 
-Additional hardware drivers can be easily included into the development environment
+**Note:** Additional hardware drivers can be easily included into the development environment
 provided they are already supported in Windows and have a Soapy SDR plugin module.
 Please `Contact us`_ about your hardware if you are interested.
 
