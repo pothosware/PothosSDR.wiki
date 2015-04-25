@@ -18,13 +18,16 @@ Available software
 * `GNU Radio processing blocks`_
 * `Soapy SDR abstraction library`_
 * `RTL SDR device driver`_
+* `Blade RF device driver`_
+* `Hack RF device driver`_
+* `USRP device driver`_
 
 .. _`Pothos data-flow framework`: https://github.com/pothosware/pothos/wiki
 .. _`Pothos development GUI`: https://github.com/pothosware/pothos-gui/wiki
 .. _`Pothos display widgets`: https://github.com/pothosware/pothos-widgets/wiki
 .. _`Poco C++ libraries`: http://pocoproject.org/
-.. _`Soapy SDR abstraction library`: https://github.com/pothosware/SoapySDR/wiki
 .. _`GNU Radio processing blocks`: https://github.com/pothosware/gnuradio/wiki
+.. _`Soapy SDR abstraction library`: https://github.com/pothosware/SoapySDR/wiki
 .. _`RTL SDR device driver`: http://sdr.osmocom.org/trac/wiki/rtl-sdr
 .. _`Blade RF device driver`: https://github.com/Nuand/bladeRF/wiki
 .. _`Hack RF device driver`: https://github.com/mossmann/hackrf/wiki
