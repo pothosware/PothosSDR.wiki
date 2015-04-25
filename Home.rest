@@ -121,7 +121,7 @@ sample rate, gain, and tune frequency.
 Device arguments are key/value pairs used to identify a specific device.
 If this is the only SDR device on the system, then empty brackets "{}" will suffice.
 
-**Recommended reading:** We recommended reading the `Pothos GUI tutorial` to learn
+**Recommended reading:** We recommended reading the `Pothos GUI tutorial`_ to learn
 about instantiating and connecting blocks, inserting graphical widgets, and much more.
 
 .. _`Pothos GUI tutorial`: https://github.com/pothosware/pothos-gui/wiki/Tutorial
