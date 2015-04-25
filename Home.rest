@@ -14,6 +14,7 @@ Available software
 * `Pothos data-flow framework`_
 * `Pothos development GUI`_
 * `Pothos display widgets`_
+* `Pothos SDR interface blocks`_
 * `Poco C++ libraries`_
 * `GNU Radio processing blocks`_
 * `Soapy SDR abstraction library`_
@@ -25,6 +26,7 @@ Available software
 .. _`Pothos data-flow framework`: https://github.com/pothosware/pothos/wiki
 .. _`Pothos development GUI`: https://github.com/pothosware/pothos-gui/wiki
 .. _`Pothos display widgets`: https://github.com/pothosware/pothos-widgets/wiki
+.. _`Pothos SDR interface blocks`: https://github.com/pothosware/pothos-sdr/wiki
 .. _`Poco C++ libraries`: http://pocoproject.org/
 .. _`GNU Radio processing blocks`: https://github.com/pothosware/gnuradio/wiki
 .. _`Soapy SDR abstraction library`: https://github.com/pothosware/SoapySDR/wiki
