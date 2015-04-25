@@ -56,4 +56,10 @@ we recommend following the instructions from the manufacturer's website or the d
 
 .. _`Zadig`: http://zadig.akeo.ie/
 
+**Note:** Standard command line utilities included with your device's driver package will be available in C:\\PothosSDR\\bin
+
+TODO image of rtl util
+
 Next, we will confirm that Soapy SDR can find your device on the system. If Soapy SDR can locate the device, then it will be usable within Pothos through the SDR source and sink blocks. Once you have installed the device's system drivers or configured the network interface appropriately (as per the manufacturer instructions), then you should be able to get the Soapy SDR command line utility to locate the device. SoapySDRUtil --find
+
+TODO image of Soapy find
