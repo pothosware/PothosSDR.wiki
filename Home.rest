@@ -7,6 +7,8 @@ to start exploring and developing in the exciting ecosystem of software-defined 
 The development environment is a single zip file with pre-built binaries
 for Pothos, GNU Radio toolkit, Soapy SDR, hardware drivers, and dependencies.
 
+.. contents:: Table of contents
+
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Available software
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -137,3 +139,16 @@ Then click "Activate topology" in the toolbar or menu to visualize the spectrum.
 about instantiating and connecting blocks, inserting graphical widgets, and much more.
 
 .. _`Pothos GUI tutorial`: https://github.com/pothosware/pothos-gui/wiki/Tutorial
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Developing new IP
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+The Pothos SDR development environment has almost everything needed to develop
+new processing blocks and hardware support modules -- with the exception of a compiler.
+To compile IP users must install `CMake`_ and Visual Studio 2012 or higher.
+The `Blocks coding guide`_ will guide you through creating a block and compilation scripts,
+and goes into intricate detail about using the Pothos Framework API.
+
+.. _`CMake`: http://www.cmake.org/download/
+.. _`Blocks coding guide`: https://github.com/pothosware/pothos-library/wiki/BlocksCodingGuide
