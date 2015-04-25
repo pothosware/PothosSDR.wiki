@@ -117,11 +117,15 @@ and the Spectrogram plotter for visualizing the sample stream.
 Locate these blocks in the block tree using the search feature,
 drag and drop them into the editor, and connect the source to the plotter.
 
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/source_dnd.png
+
 Before continuing, the SDR source block must be configured.
 Double click on the source block, and enter the desired device arguments,
 sample rate, gain, and tune frequency.
 Device arguments are key/value pairs used to identify a specific device.
 If this is the only SDR device on the system, then empty brackets "{}" will suffice.
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/properties_panel.png
 
 **Recommended reading:** We recommended reading the `Pothos GUI tutorial`_ to learn
 about instantiating and connecting blocks, inserting graphical widgets, and much more.
