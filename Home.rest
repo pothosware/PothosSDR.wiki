@@ -80,15 +80,17 @@ A copy of Zadig is included in the root of the development environment.
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/zadig_use.png
 
-Standard command line utilities that are included with your device's driver package will be available in C:\\PothosSDR\\bin
+Standard command line utilities for your device will be available in C:\\PothosSDR\\bin
 In the example below, we use rtl_eeprom.exe to demonstrate that the RTL device can be detected and communicated with through its device driver.
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/rtl_eeprom.png
 
 Next, we will confirm that Soapy SDR can find your device on the system.
-If Soapy SDR can locate the device, then it will be usable within Pothos through the SDR source and sink blocks.
-Once you have installed the device's system drivers or configured the network interface appropriately (as per the manufacturer instructions),
-then you should be able to get the Soapy SDR command line utility to locate the device via the SoapySDRUtil.exe application.
+If Soapy SDR can locate the device,
+then it will be usable within Pothos through the SDR source and sink blocks.
+After installing the device's system drivers
+or configuring the network interface appropriately (as per the manufacturer instructions),
+use the SoapySDRUtil.exe command line utility to locate the device:
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/soapy_find.png
 
