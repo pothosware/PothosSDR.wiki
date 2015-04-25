@@ -15,7 +15,8 @@ Currently available hardware support:
 * hackRF
 * usrp
 
-Additional hardware drivers can be included if there is windows support.
+Additional hardware drivers can be easily included into the development environment
+provided they are already supported in Windows and have a Soapy SDR plugin module.
 Please `Contact us`_ about your hardware if you are interested.
 
 .. _`Contact us`: https://github.com/pothosware/pothos/wiki/Support
