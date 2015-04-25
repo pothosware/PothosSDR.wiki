@@ -34,17 +34,26 @@ Download and install
 
 * In order to use command line utilities (an optional step),
   users should add the directory C:\\PothosSDR\\bin to the system PATH.
-  See instructions for `editing the PATH environment variable`_,
+  See instructions for editing the `PATH environment variable`_,
   or use a tool like `RapidEE`_.
 
 .. _`Downloads page`: http://downloads.myriadrf.org/builds/test/
-.. _`editing the PATH environment variable`: http://www.computerhope.com/issues/ch000549.htm
+.. _`PATH environment variable`: http://www.computerhope.com/issues/ch000549.htm
 .. _`RapidEE`: http://www.rapidee.com/en/about
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Recognizing your device
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-**Notes for USB devices:** USB devices typically use libusb. The first thing to do for a USB device is to make it available under libusb using `Zadig`_. Simply attach your SDR device via USB and run Zadig on every unrecognized device. A copy of Zadig is included in the root of the development environment.
+Once the development environment is setup,
+you should ensure that your SDR device is visible to the system.
+Typically this step involves installing system drivers (PCIe/USB)
+or configuring network interfaces, depending upon your device's PC interface.
+Since its not possible to document the instructions for every device and every driver here,
+we recommend following the instructions from the manufacturer's website or the device driver's home page.
+
+**Notes for USB devices:** USB-based SDR devices typically use libusb. The first thing to do for a USB device is to make it available under libusb using `Zadig`_. Simply attach your SDR device via USB and run Zadig on every unrecognized device. A copy of Zadig is included in the root of the development environment.
 
 .. _`Zadig`: http://zadig.akeo.ie/
+
+Next, we will confirm that Soapy SDR can find your device on the system. If Soapy SDR can locate the device, then it will be usable within Pothos through the SDR source and sink blocks. Once you have installed the device's system drivers or configured the network interface appropriately (as per the manufacturer instructions), then you should be able to get the Soapy SDR command line utility to locate the device. SoapySDRUtil --find
