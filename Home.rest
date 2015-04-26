@@ -60,7 +60,7 @@ Download and install
   See instructions for editing the `PATH environment variable`_,
   or use a tool like `RapidEE`_.
 
-.. _`Downloads page`: http://downloads.myriadrf.org/builds/test/
+.. _`Downloads page`: http://downloads.myriadrf.org/builds/PothosSDR/
 .. _`PATH environment variable`: http://www.computerhope.com/issues/ch000549.htm
 .. _`RapidEE`: http://www.rapidee.com/en/about
 
