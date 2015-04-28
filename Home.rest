@@ -89,7 +89,7 @@ A copy of Zadig is included in the root of the development environment.
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/zadig_use.png
 
 ###############################
-Driver utilities
+Device specific utilities
 ###############################
 
 Standard command line utilities for your device will be available in C:\\PothosSDR\\bin
@@ -98,7 +98,7 @@ In the example below, we use rtl_eeprom.exe to demonstrate that the RTL device c
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/rtl_eeprom.png
 
 ###############################
-Soapy SDR Utility
+The Soapy SDR utility
 ###############################
 
 Next, we will confirm that Soapy SDR can find your device on the system.
