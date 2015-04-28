@@ -24,6 +24,7 @@ Available software
 * `Blade RF device driver`_
 * `Hack RF device driver`_
 * `USRP device driver`_
+* `UmTRX device driver`_
 
 .. _`Pothos data-flow framework`: https://github.com/pothosware/pothos/wiki
 .. _`Pothos development GUI`: https://github.com/pothosware/pothos-gui/wiki
@@ -36,6 +37,7 @@ Available software
 .. _`Blade RF device driver`: https://github.com/Nuand/bladeRF/wiki
 .. _`Hack RF device driver`: https://github.com/mossmann/hackrf/wiki
 .. _`USRP device driver`: https://github.com/EttusResearch/uhd/wiki
+.. _`UmTRX device driver`: http://umtrx.org/
 
 **Note:** Additional hardware drivers can be easily included into the development environment
 provided they are already supported in Windows and have a Soapy SDR plugin module.
