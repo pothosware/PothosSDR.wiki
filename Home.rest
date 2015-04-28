@@ -134,9 +134,9 @@ Potential warnings
 ###############################
 
 * Users may get a warning about firewall rules when launching the Pothos GUI.
-  This GUI launches sub-processes and communicates with them over TCP.
+  The GUI launches various sub-processes and communicates with them over TCP.
   Make sure to allow the firewall exception for Pothos GUI for proper operation.
-* Pothos may print an initialization error about loading a Python module.
+* Pothos may print an initialization error about loading the Python support module.
   This is a harmless error that happens when the Python environment is not installed.
   To create and use Python-based processing IP, read more in the development section.
 
