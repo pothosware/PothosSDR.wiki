@@ -144,9 +144,9 @@ about instantiating and connecting blocks, inserting graphical widgets, and much
 Developing new IP
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-===============================
+###############################
 C++ development
-===============================
+###############################
 
 The Pothos SDR development environment has almost everything needed to develop
 new processing blocks and hardware support modules -- with the exception of a compiler.
@@ -157,9 +157,9 @@ and goes into intricate detail about using the Pothos Framework API.
 .. _`CMake`: http://www.cmake.org/download/
 .. _`Blocks coding guide`: https://github.com/pothosware/pothos-library/wiki/BlocksCodingGuide
 
-===============================
+###############################
 Python bindings
-===============================
+###############################
 
 In addition, users can create and use blocks written in the Python programming language.
 Read more about creating Python processing blocks on the `Python toolkit wiki`_.
