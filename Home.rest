@@ -115,6 +115,17 @@ To launch Pothos GUI, open C:\\PothosSDR in the windows explorer and double clic
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/pothos_launch.png
 
 ###############################
+Potential warnings
+###############################
+
+* Users may get a warning about firewall rules when launching the Pothos GUI.
+  This GUI launches sub-processes and communicates with them over TCP.
+  Make sure to allow the firewall exception for Pothos GUI for proper operation.
+* Pothos may print an initialization error about loading a Python module.
+  This is a harmless error that happens when the Python environment is not installed.
+  To create and use Python-based processing IP, read more in the development section.
+
+###############################
 Instantiating blocks
 ###############################
 
@@ -126,7 +137,7 @@ drag and drop them into the editor, and connect the source to the plotter.
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/source_dnd.png
 
 ###############################
-Configuring the source
+Configuring properties
 ###############################
 
 Before continuing, the SDR source block must be configured.
@@ -148,7 +159,7 @@ Then click "Activate topology" in the toolbar or menu to visualize the spectrum.
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/simple_plotter.png
 
 ###############################
-Recommended reading
+Further reading
 ###############################
 
 We recommended reading the `Pothos GUI tutorial`_ to learn
@@ -174,7 +185,7 @@ and goes into intricate detail about using the Pothos Framework API.
 .. _`Blocks coding guide`: https://github.com/pothosware/pothos-library/wiki/BlocksCodingGuide
 
 ###############################
-Python bindings
+Python development
 ###############################
 
 In addition, users can create and use blocks written in the Python programming language.
