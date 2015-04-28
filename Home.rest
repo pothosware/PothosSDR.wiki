@@ -203,9 +203,10 @@ Python development
 In addition, users can create and use blocks written in the Python programming language.
 Read more about creating Python processing blocks on the `Python toolkit wiki`_.
 
-**Note:** The development environment comes pre-built with python bindings,
-however users must install `Python 3.4`_ and `numpy`_ for Python 3.4.
-Make sure to choose the 64-bit installers both Python and numpy.
+**Additional dependencies:** The development environment comes pre-built with python bindings,
+however in addition to the compiler, users must install `Python 3.4`_ and `numpy`_.
+Make sure to choose the 64-bit Python 3.4 installers both Python and numpy.
+The wheel installation file for numpy can be installed with the Python pip utility.
 
 .. _`Python 3.4`: https://www.python.org/downloads/
 .. _`numpy`: http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy
