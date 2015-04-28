@@ -196,7 +196,7 @@ The `Blocks coding guide`_ will guide you through creating a block and compilati
 and goes into intricate detail about using the Pothos Framework API.
 
 **Additional dependencies:**
-To compile IP users must install `CMake`_ and Visual Studio 2012 or higher.
+To develop IP users must install `CMake`_ and Visual Studio 2012 or higher.
 
 .. _`CMake`: http://www.cmake.org/download/
 .. _`Blocks coding guide`: https://github.com/pothosware/pothos-library/wiki/BlocksCodingGuide
