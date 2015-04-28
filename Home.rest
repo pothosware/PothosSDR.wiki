@@ -64,6 +64,9 @@ Download and install
 .. _`PATH environment variable`: http://www.computerhope.com/issues/ch000549.htm
 .. _`RapidEE`: http://www.rapidee.com/en/about
 
+**Note:** In the future, we plan to replace the zip file with an exe that can set the PATH
+and allow the installation directory to be selected.
+
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Recognizing your device
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
