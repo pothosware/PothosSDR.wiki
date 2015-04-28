@@ -75,7 +75,11 @@ or configuring network interfaces, depending upon your device's PC interface.
 Since its not possible to document the instructions for every device and every driver here,
 we recommend following the instructions from the manufacturer's website or the device driver's home page.
 
-**Notes for USB devices:** USB-based SDR devices typically use libusb.
+###############################
+Notes for USB devices
+###############################
+
+USB-based SDR devices typically use libusb.
 The first thing to do for a USB device is to make it available under libusb using `Zadig`_.
 Simply attach your SDR device via USB and run Zadig on every unrecognized device.
 A copy of Zadig is included in the root of the development environment.
@@ -84,10 +88,18 @@ A copy of Zadig is included in the root of the development environment.
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/zadig_use.png
 
+###############################
+Driver utilities
+###############################
+
 Standard command line utilities for your device will be available in C:\\PothosSDR\\bin
 In the example below, we use rtl_eeprom.exe to demonstrate that the RTL device can be detected and communicated with through its device driver.
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/rtl_eeprom.png
+
+###############################
+Soapy SDR Utility
+###############################
 
 Next, we will confirm that Soapy SDR can find your device on the system.
 If Soapy SDR can locate the device,
