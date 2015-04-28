@@ -114,12 +114,20 @@ To launch Pothos GUI, open C:\\PothosSDR in the windows explorer and double clic
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/pothos_launch.png
 
+###############################
+Instantiating blocks
+###############################
+
 To visualize spectrum, we will the SDR source block for collecting samples,
 and the Spectrogram plotter for visualizing the sample stream.
 Locate these blocks in the block tree using the search feature,
 drag and drop them into the editor, and connect the source to the plotter.
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/source_dnd.png
+
+###############################
+Configuring the source
+###############################
 
 Before continuing, the SDR source block must be configured.
 Double click on the source block, and enter the desired device arguments,
@@ -129,19 +137,27 @@ If this is the only SDR device on the system, then empty brackets "{}" will suff
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/properties_panel.png
 
+###############################
+Activate the design
+###############################
+
 After instantiating, configuring, and connecting both blocks,
 right click on the editor and select "Insert graph widgets" to insert the plotter.
 Then click "Activate topology" in the toolbar or menu to visualize the spectrum.
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/simple_plotter.png
 
-**Recommended reading:** We recommended reading the `Pothos GUI tutorial`_ to learn
+###############################
+Recommended reading
+###############################
+
+We recommended reading the `Pothos GUI tutorial`_ to learn
 about instantiating and connecting blocks, inserting graphical widgets, and much more.
 
 .. _`Pothos GUI tutorial`: https://github.com/pothosware/pothos-gui/wiki/Tutorial
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Developing new IP
+Developing processing IP
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 ###############################
