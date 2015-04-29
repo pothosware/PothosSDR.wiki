@@ -11,9 +11,11 @@ The goal is to help users to get started quickly without the need for downloadin
 Getting started tutorial
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-This tutorial will guide users through downloading and installing the pre-built Windows Pothos SDR development environment. Users will make sure that their SDR devices are installed properly and can communicate with the environment. And finally, the tutorial will cover building a simple visualization application in the Pothos GUI. Lets get started!
+The `getting started tutorial`_ will guide users through downloading and installing the pre-built Windows Pothos SDR development environment. Users will make sure that their SDR devices are installed properly and can communicate with the environment. And finally, the tutorial will cover building a simple visualization application in the Pothos GUI. Lets get started!
 
 * https://github.com/pothosware/PothosSDR/wiki/Tutorial
+
+.. _`getting started tutorial`: https://github.com/pothosware/PothosSDR/wiki/Tutorial
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/simple_plotter.png
 
