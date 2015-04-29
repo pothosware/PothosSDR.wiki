@@ -1,6 +1,6 @@
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Pothos SDR basic tutorial
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+==================================================
+Pothos SDR environment tutorial
+==================================================
 
 This tutorial will guide users through downloading and installing the pre-built Windows Pothos SDR development environment. Users will make sure that their SDR devices are installed properly and can communicate with the environment. And finally, the tutorial will cover building a simple visualization application in the Pothos GUI. Lets get started!
 
