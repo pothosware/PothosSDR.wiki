@@ -7,191 +7,23 @@ to start exploring and developing in the exciting ecosystem of open-source softw
 The development environment is a pre-built package based around the Pothos data-flow suite, and contains graphical design tools, GNU Radio signal processing blocks, and various drivers for hardware support.
 The goal is to help users to get started quickly without the need for downloading and compiling dozens of software packages.
 
-**About Pothos:** The Pothos project is a complete data-flow framework for creating topologies of interconnected processing blocks. Pothos is a stand-alone framework library, with graphical designer tools, visualization widgets, and various toolkits containing processing and interface blocks. Learn more on the `Pothos wiki page`_.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Getting started tutorial
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+This tutorial will guide users through downloading and installing the pre-built Windows Pothos SDR development environment. Users will make sure that their SDR devices are installed properly and can communicate with the environment. And finally, the tutorial will cover building a simple visualization application in the Pothos GUI. Lets get started!
+
+* https://github.com/pothosware/PothosSDR/wiki/Tutorial
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/simple_plotter.png
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+About the Pothos project
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+The Pothos project is a complete data-flow framework for creating topologies of interconnected processing blocks. Pothos is a stand-alone framework library, with graphical designer tools, visualization widgets, and various toolkits containing processing and interface blocks. Learn more on the `Pothos wiki page`_.
 
 .. _`Pothos wiki page`: https://github.com/pothosware/pothos/wiki
-
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/simple_plotter.png
-
-.. contents:: Table of contents
-
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Download and install
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-.. image:: http://i.imgur.com/na9CLed.png
-
-* Grab the most recent copy of PothosSDR.zip from the `Downloads page`_.
-
-* The zip file contains a directory named PothosSDR.
-  This directory must be unpacked to the root of the C:\\ drive.
-  The development files must be located **exactly in C:\\PothosSDR**
-  because many of the software packages are compiled with hard-coded paths
-  for locating plugin modules.
-
-* In order to use command line utilities (an optional step),
-  users should add the directory C:\\PothosSDR\\bin to the system PATH.
-  See instructions for editing the `PATH environment variable`_,
-  or use a tool like `RapidEE`_.
-
-.. _`Downloads page`: http://downloads.myriadrf.org/builds/PothosSDR/
-.. _`PATH environment variable`: http://www.computerhope.com/issues/ch000549.htm
-.. _`RapidEE`: http://www.rapidee.com/en/about
-
-**Note:** In the future, we plan to replace the zip file with an exe that can set the PATH
-and allow the installation directory to be selected.
-
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Recognizing your device
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-.. image:: http://i.imgur.com/87e5Oib.png
-
-Once the development environment is setup,
-you should ensure that your SDR device is visible to the system.
-Typically this step involves installing system drivers (PCIe/USB)
-or configuring network interfaces, depending upon your device's PC interface.
-Since its not possible to document the instructions for every device and every driver here,
-we recommend following the instructions from the manufacturer's website or the device driver's home page.
-
-###############################
-Notes for USB devices
-###############################
-
-USB-based SDR devices typically use libusb.
-The first thing to do for a USB device is to make it available under libusb using `Zadig`_.
-Simply attach your SDR device via USB and run Zadig on every unrecognized device.
-A copy of Zadig is included in the root of the development environment.
-
-.. _`Zadig`: http://zadig.akeo.ie/
-
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/zadig_use.png
-
-###############################
-Device specific utilities
-###############################
-
-Standard command line utilities for your device will be available in C:\\PothosSDR\\bin
-In the example below, we use rtl_eeprom.exe to demonstrate that the RTL device can be detected and communicated with through its device driver.
-
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/rtl_eeprom.png
-
-###############################
-The Soapy SDR utility
-###############################
-
-Next, we will confirm that Soapy SDR can find your device on the system.
-If Soapy SDR can locate the device,
-then it will be usable within Pothos through the SDR source and sink blocks.
-After installing the device's system drivers
-or configuring the network interface appropriately (as per the manufacturer instructions),
-use the SoapySDRUtil.exe command line utility to locate the device:
-
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/soapy_find.png
-
-Once the device can be found on the system through the SoapySDRUtil.exe,
-it can be instantiated using the same discovered key/value identifiers:
-
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/soapy_make.png
-
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Launch Pothos GUI
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Lets get started by visualizing sample data from the SDR device!
-
-At the root of the SDR development environment, there is a launcher shortcut for Pothos GUI.
-To launch Pothos GUI, open C:\\PothosSDR in the windows explorer and double click on the PothosGui.exe launcher:
-
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/pothos_launch.png
-
-###############################
-Potential warnings
-###############################
-
-* Users may get a warning about firewall rules when launching the Pothos GUI.
-  The GUI launches various sub-processes and communicates with them over TCP.
-  Make sure to allow the firewall exception for Pothos GUI for proper operation.
-* Pothos may print an initialization error about loading the Python support module.
-  This is a harmless error that happens when the Python environment is not installed.
-  To create and use Python-based processing IP, read more in the development section.
-
-###############################
-Instantiating blocks
-###############################
-
-To visualize spectrum, we will the SDR source block for collecting samples,
-and the Spectrogram plotter for visualizing the sample stream.
-Locate these blocks in the block tree using the search feature,
-drag and drop them into the editor, and connect the source to the plotter.
-
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/source_dnd.png
-
-###############################
-Configuring properties
-###############################
-
-Before continuing, the SDR source block must be configured.
-Double click on the source block, and enter the desired device arguments,
-sample rate, gain, and tune frequency.
-Device arguments are key/value pairs used to identify a specific device.
-If this is the only SDR device on the system, then empty brackets "{}" will suffice.
-
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/properties_panel.png
-
-###############################
-Activate the design
-###############################
-
-After instantiating, configuring, and connecting both blocks,
-right click on the editor and select "Insert graph widgets" to insert the plotter.
-Then click "Activate topology" in the toolbar or menu to visualize the spectrum.
-
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/simple_plotter.png
-
-###############################
-Further reading
-###############################
-
-We recommended reading the `Pothos GUI tutorial`_ to learn
-about instantiating and connecting blocks, inserting graphical widgets, and much more.
-
-.. _`Pothos GUI tutorial`: https://github.com/pothosware/pothos-gui/wiki/Tutorial
-
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Developing processing IP
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-###############################
-C++ development
-###############################
-
-The Pothos SDR development environment has almost everything needed to develop
-new processing blocks and hardware support modules.
-The `Blocks coding guide`_ will guide you through creating a block and compilation scripts,
-and goes into intricate detail about using the Pothos Framework API.
-
-**Additional dependencies:**
-To develop IP users must install `CMake`_ and Visual Studio 2012 or higher.
-
-.. _`CMake`: http://www.cmake.org/download/
-.. _`Blocks coding guide`: https://github.com/pothosware/pothos-library/wiki/BlocksCodingGuide
-
-###############################
-Python development
-###############################
-
-In addition, users can create and use blocks written in the Python programming language.
-Read more about creating Python processing blocks on the `Python toolkit wiki`_.
-
-**Additional dependencies:** The development environment comes pre-built with python bindings,
-however in addition to the compiler, users must install `Python 3.4`_ and `numpy`_.
-Make sure to choose the 64-bit Python 3.4 installers both Python and numpy.
-The wheel installation file for numpy can be installed with the Python pip utility.
-
-.. _`Python 3.4`: https://www.python.org/downloads/
-.. _`numpy`: http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy
-.. _`Python toolkit wiki`: https://github.com/pothosware/pothos-python/wiki
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Get the source code
