@@ -3,6 +3,7 @@
 Resources
 -----------------------------------------------------------------
 
+* `Included software packages`_
 * `Getting started tutorial`_
 * `Pothos GUI tutorial`_
 * `Blocks coding guide`_
@@ -16,6 +17,7 @@ Projects
 * `Soapy SDR project`_
 
 .. _`Home`: https://github.com/pothosware/PothosSDR/wiki
+.. _`Included software packages`: https://github.com/pothosware/PothosSDR/wiki/Sources
 .. _`Getting started tutorial`: https://github.com/pothosware/PothosSDR/wiki/Tutorial
 .. _`Pothos GUI tutorial`: https://github.com/pothosware/pothos-gui/wiki/Tutorial
 .. _`Blocks coding guide`: https://github.com/pothosware/pothos-library/wiki/BlocksCodingGuide 
