@@ -51,6 +51,8 @@ Please `Contact us`_ about your hardware if you are interested.
 Download and install
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+.. image:: http://i.imgur.com/na9CLed.png
+
 * Grab the most recent copy of PothosSDR.zip from the `Downloads page`_.
 
 * The zip file contains a directory named PothosSDR.
@@ -74,6 +76,8 @@ and allow the installation directory to be selected.
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Recognizing your device
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. image: http://i.imgur.com/87e5Oib.png
 
 Once the development environment is setup,
 you should ensure that your SDR device is visible to the system.
