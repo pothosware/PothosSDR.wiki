@@ -194,7 +194,7 @@ The wheel installation file for numpy can be installed with the Python pip utili
 .. _`Python toolkit wiki`: https://github.com/pothosware/pothos-python/wiki
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Get the source
+Get the source code
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. image:: http://i.imgur.com/rmE4ERZ.png
