@@ -1,0 +1,39 @@
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Available software packages
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. image:: http://i.imgur.com/rmE4ERZ.png
+
+Everything in the pre-built environment is built on top of freely available open-source software. Here is a list of software and device drivers included in the environment. Note that not all dependencies are listed:
+
+* `Pothos data-flow framework`_
+* `Pothos development GUI`_
+* `Pothos display widgets`_
+* `Pothos SDR interface blocks`_
+* `Poco C++ libraries`_
+* `GNU Radio processing blocks`_
+* `Soapy SDR abstraction library`_
+* `RTL SDR device driver`_
+* `Blade RF device driver`_
+* `Hack RF device driver`_
+* `USRP device driver`_
+* `UmTRX device driver`_
+
+.. _`Pothos data-flow framework`: https://github.com/pothosware/pothos/wiki
+.. _`Pothos development GUI`: https://github.com/pothosware/pothos-gui/wiki
+.. _`Pothos display widgets`: https://github.com/pothosware/pothos-widgets/wiki
+.. _`Pothos SDR interface blocks`: https://github.com/pothosware/pothos-sdr/wiki
+.. _`Poco C++ libraries`: http://pocoproject.org/
+.. _`GNU Radio processing blocks`: https://github.com/pothosware/gnuradio/wiki
+.. _`Soapy SDR abstraction library`: https://github.com/pothosware/SoapySDR/wiki
+.. _`RTL SDR device driver`: http://sdr.osmocom.org/trac/wiki/rtl-sdr
+.. _`Blade RF device driver`: https://github.com/Nuand/bladeRF/wiki
+.. _`Hack RF device driver`: https://github.com/mossmann/hackrf/wiki
+.. _`USRP device driver`: https://github.com/EttusResearch/uhd/wiki
+.. _`UmTRX device driver`: http://umtrx.org/
+
+**Note:** Additional hardware drivers can be easily included into the development environment
+provided they are already supported in Windows and have a Soapy SDR plugin module.
+Please `Contact us`_ about your hardware if you are interested.
+
+.. _`Contact us`: https://github.com/pothosware/pothos/wiki/Support
