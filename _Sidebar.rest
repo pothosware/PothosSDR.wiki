@@ -1,11 +1,24 @@
-* `Dev environment home`_
+* `Home`_
+-----------------------------------------------------------------
+Resources
+-----------------------------------------------------------------
+
 * `Getting started tutorial`_
-* `Pothos project home`_
-* `Soapy SDR project`_
+* `Pothos GUI tutorial`_
+* `Blocks coding guide`_
 * `Help and support`_
 
-.. _`SDR Dev environment home`: https://github.com/pothosware/PothosSDR/wiki
+-----------------------------------------------------------------
+Projects
+-----------------------------------------------------------------
+
+* `Pothos project home`_
+* `Soapy SDR project`_
+
+.. _`Home`: https://github.com/pothosware/PothosSDR/wiki
 .. _`Getting started tutorial`: https://github.com/pothosware/PothosSDR/wiki/Tutorial
+.. _`Pothos GUI tutorial`: https://github.com/pothosware/pothos-gui/wiki/Tutorial
+.. _`Blocks coding guide`: https://github.com/pothosware/pothos-library/wiki/BlocksCodingGuide 
 .. _`Pothos project home`: https://github.com/pothosware/pothos/wiki
 .. _`Soapy SDR project`: https://github.com/pothosware/SoapySDR/wiki
 .. _`Help and support`: https://github.com/pothosware/pothos/wiki/Support 
