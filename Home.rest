@@ -7,6 +7,19 @@ to start exploring and developing in the exciting ecosystem of open-source softw
 The development environment is a pre-built package based around the Pothos data-flow suite, and contains graphical design tools, GNU Radio signal processing blocks, and various drivers for hardware support.
 The goal is to help users to get started quickly without the need for downloading and compiling dozens of software packages.
 
+**Whats in the development environment? Where is the source code?**
+Checkout the `sources wiki page`_ for a list of available software in the pre-built environment
+
+.. _`sources wiki page`: https://github.com/pothosware/PothosSDR/wiki/Sources
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+About the Pothos project
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+The Pothos project is a complete data-flow framework for creating topologies of interconnected processing blocks. Pothos is a stand-alone framework library, with graphical designer tools, visualization widgets, and various toolkits containing processing and interface blocks. Learn more on the `Pothos wiki page`_.
+
+.. _`Pothos wiki page`: https://github.com/pothosware/pothos/wiki
+
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Getting started tutorial
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -19,50 +32,11 @@ The `getting started tutorial`_ will guide users through downloading and install
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/simple_plotter.png
 
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-About the Pothos project
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-The Pothos project is a complete data-flow framework for creating topologies of interconnected processing blocks. Pothos is a stand-alone framework library, with graphical designer tools, visualization widgets, and various toolkits containing processing and interface blocks. Learn more on the `Pothos wiki page`_.
-
-.. _`Pothos wiki page`: https://github.com/pothosware/pothos/wiki
-
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Get the source code
+Help and support
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-.. image:: http://i.imgur.com/rmE4ERZ.png
-
-Everything in the pre-built environment is built on top of freely available open-source software. Here is a list of software and device drivers included in the environment. Note that not all dependencies are listed:
-
-* `Pothos data-flow framework`_
-* `Pothos development GUI`_
-* `Pothos display widgets`_
-* `Pothos SDR interface blocks`_
-* `Poco C++ libraries`_
-* `GNU Radio processing blocks`_
-* `Soapy SDR abstraction library`_
-* `RTL SDR device driver`_
-* `Blade RF device driver`_
-* `Hack RF device driver`_
-* `USRP device driver`_
-* `UmTRX device driver`_
-
-.. _`Pothos data-flow framework`: https://github.com/pothosware/pothos/wiki
-.. _`Pothos development GUI`: https://github.com/pothosware/pothos-gui/wiki
-.. _`Pothos display widgets`: https://github.com/pothosware/pothos-widgets/wiki
-.. _`Pothos SDR interface blocks`: https://github.com/pothosware/pothos-sdr/wiki
-.. _`Poco C++ libraries`: http://pocoproject.org/
-.. _`GNU Radio processing blocks`: https://github.com/pothosware/gnuradio/wiki
-.. _`Soapy SDR abstraction library`: https://github.com/pothosware/SoapySDR/wiki
-.. _`RTL SDR device driver`: http://sdr.osmocom.org/trac/wiki/rtl-sdr
-.. _`Blade RF device driver`: https://github.com/Nuand/bladeRF/wiki
-.. _`Hack RF device driver`: https://github.com/mossmann/hackrf/wiki
-.. _`USRP device driver`: https://github.com/EttusResearch/uhd/wiki
-.. _`UmTRX device driver`: http://umtrx.org/
-
-**Note:** Additional hardware drivers can be easily included into the development environment
-provided they are already supported in Windows and have a Soapy SDR plugin module.
-Please `Contact us`_ about your hardware if you are interested.
+We would love to hear your feedback, feature requests, and bug reports.
+Please don't hesitate to `Contact us`_ or simply let us know that you are using the environment.
 
 .. _`Contact us`: https://github.com/pothosware/pothos/wiki/Support
