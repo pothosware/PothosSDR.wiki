@@ -17,6 +17,12 @@ Available software
 
 .. image:: http://i.imgur.com/rmE4ERZ.png
 
+The Pothos project is a complete data-flow framework for creating topologies of interconnected processing blocks. Pothos is a stand-alone framework library, with graphical designer tools, visualization widgets, and various toolkits containing processing and interface blocks. Learn more on the `Pothos wiki page`_.
+
+.. _`Pothos wiki page`: https://github.com/pothosware/pothos/wiki
+
+Here is a list of software and device drivers included in the environment. Note that not all dependencies are listed:
+
 * `Pothos data-flow framework`_
 * `Pothos development GUI`_
 * `Pothos display widgets`_
