@@ -15,7 +15,7 @@ for Pothos, GNU Radio toolkit, Soapy SDR, hardware drivers, and dependencies.
 Available software
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-.. image:: http://i.imgur.com/k7cv76t.jpg
+.. image:: http://i.imgur.com/rmE4ERZ.png
 
 * `Pothos data-flow framework`_
 * `Pothos development GUI`_
