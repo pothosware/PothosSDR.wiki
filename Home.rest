@@ -4,10 +4,10 @@ Pothos SDR dev environment
 
 The Pothos SDR development environment makes it easy for Windows users
 to start exploring and developing in the exciting ecosystem of software-defined radio.
-The development environment is a single zip file with pre-built binaries
-for Pothos, GNU Radio toolkit, Soapy SDR, hardware drivers, and dependencies.
+The development environment is a pre-built package based around the Pothos data-flow suite, and contains graphical design tools, GNU Radio signal processing blocks, and various drivers for hardware support.
+The goal is to help users to get started quickly without the need for downloading and compiling dozens of software packages.
 
-The Pothos project is a complete data-flow framework for creating topologies of interconnected processing blocks. Pothos is a stand-alone framework library, with graphical designer tools, visualization widgets, and various toolkits containing processing and interface blocks. Learn more on the `Pothos wiki page`_.
+**About Pothos:** The Pothos project is a complete data-flow framework for creating topologies of interconnected processing blocks. Pothos is a stand-alone framework library, with graphical designer tools, visualization widgets, and various toolkits containing processing and interface blocks. Learn more on the `Pothos wiki page`_.
 
 .. _`Pothos wiki page`: https://github.com/pothosware/pothos/wiki
 
