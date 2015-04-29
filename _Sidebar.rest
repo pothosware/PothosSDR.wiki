@@ -1,6 +1,6 @@
-* `SDR Dev environment home`_
+* `Dev environment home`_
 * `Getting started tutorial`_
-* `Pothos project`_
+* `Pothos project home`_
 * `Soapy SDR project`_
 * `Help and support`_
 
