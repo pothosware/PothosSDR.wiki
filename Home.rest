@@ -7,6 +7,8 @@ to start exploring and developing in the exciting ecosystem of software-defined 
 The development environment is a single zip file with pre-built binaries
 for Pothos, GNU Radio toolkit, Soapy SDR, hardware drivers, and dependencies.
 
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/simple_plotter.png
+
 .. contents:: Table of contents
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
