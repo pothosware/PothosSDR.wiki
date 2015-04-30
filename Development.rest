@@ -14,6 +14,8 @@ To develop IP users must install `CMake`_ and Visual Studio 2012 or higher.
 C++ processing blocks
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+Users can create processing blocks in C++ that will be usable
+from the framework APIs and within the Pothos GUI.
 The `Blocks coding guide`_ will guide you through creating a block and compilation scripts,
 and goes into intricate detail about using the Pothos Framework API.
 
