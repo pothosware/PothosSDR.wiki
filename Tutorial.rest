@@ -144,6 +144,8 @@ Then click "Activate topology" in the toolbar or menu to visualize the spectrum.
 Further reading
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+.. image:: http://i.imgur.com/SqDvHYE.png
+
 * Checkout the `Pothos GUI tutorial`_ to learn about instantiating and connecting blocks,
   inserting graphical widgets, and much more.
 * Interested in creating custom processing blocks or driver development?
