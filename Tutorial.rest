@@ -144,42 +144,10 @@ Then click "Activate topology" in the toolbar or menu to visualize the spectrum.
 Further reading
 ###############################
 
-We recommended reading the `Pothos GUI tutorial`_ to learn
-about instantiating and connecting blocks, inserting graphical widgets, and much more.
+* Checkout the `Pothos GUI tutorial`_ to learn about instantiating and connecting blocks,
+  inserting graphical widgets, and much more.
+* Interested in creating custom processing blocks or driver development?
+  Checkout the `Developing IP wiki page`.
 
 .. _`Pothos GUI tutorial`: https://github.com/pothosware/pothos-gui/wiki/Tutorial
-
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Developing processing IP
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-###############################
-C++ development
-###############################
-
-The Pothos SDR development environment has almost everything needed to develop
-new processing blocks and hardware support modules.
-The `Blocks coding guide`_ will guide you through creating a block and compilation scripts,
-and goes into intricate detail about using the Pothos Framework API.
-
-**Additional dependencies:**
-To develop IP users must install `CMake`_ and Visual Studio 2012 or higher.
-
-.. _`CMake`: http://www.cmake.org/download/
-.. _`Blocks coding guide`: https://github.com/pothosware/pothos-library/wiki/BlocksCodingGuide
-
-###############################
-Python development
-###############################
-
-In addition, users can create and use blocks written in the Python programming language.
-Read more about creating Python processing blocks on the `Python toolkit wiki`_.
-
-**Additional dependencies:** The development environment comes pre-built with python bindings,
-however in addition to the compiler, users must install `Python 3.4`_ and `numpy`_.
-Make sure to choose the 64-bit Python 3.4 installers both Python and numpy.
-The wheel installation file for numpy can be installed with the Python pip utility.
-
-.. _`Python 3.4`: https://www.python.org/downloads/
-.. _`numpy`: http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy
-.. _`Python toolkit wiki`: https://github.com/pothosware/pothos-python/wiki
+.. _`Developing IP wiki page`: https://github.com/pothosware/PothosSDR/wiki/Development
