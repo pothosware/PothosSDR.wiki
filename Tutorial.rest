@@ -140,9 +140,9 @@ Then click "Activate topology" in the toolbar or menu to visualize the spectrum.
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/simple_plotter.png
 
-###############################
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Further reading
-###############################
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * Checkout the `Pothos GUI tutorial`_ to learn about instantiating and connecting blocks,
   inserting graphical widgets, and much more.
