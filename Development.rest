@@ -39,7 +39,7 @@ The wheel installation file for numpy can be installed with the Python pip utili
 Hardware support modules
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-SDR Devices are supported through the `Soapy SDR` abstraction library.
+SDR Devices are supported through the `Soapy SDR abstraction library`_.
 Supporting a new device is a matter of creating a plugin module in C++ that bridges calls from the device driver to abstraction calls in Soapy SDR. Read more about the `Soapy SDR driver API`_.
 
 .. _`Soapy SDR abstraction library`: https://github.com/pothosware/SoapySDR/wiki
