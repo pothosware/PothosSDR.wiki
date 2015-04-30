@@ -6,6 +6,7 @@ Resources
 * `Supported software`_
 * `Getting started tutorial`_
 * `Pothos GUI tutorial`_
+* `Developing IP`_
 * `Blocks coding guide`_
 * `Help and support`_
 
@@ -20,6 +21,7 @@ Projects
 .. _`Supported software`: https://github.com/pothosware/PothosSDR/wiki/Sources
 .. _`Getting started tutorial`: https://github.com/pothosware/PothosSDR/wiki/Tutorial
 .. _`Pothos GUI tutorial`: https://github.com/pothosware/pothos-gui/wiki/Tutorial
+.. _`Developing IP`: https://github.com/pothosware/PothosSDR/wiki/Development
 .. _`Blocks coding guide`: https://github.com/pothosware/pothos-library/wiki/BlocksCodingGuide 
 .. _`Pothos project home`: https://github.com/pothosware/pothos/wiki
 .. _`Soapy SDR project`: https://github.com/pothosware/SoapySDR/wiki
