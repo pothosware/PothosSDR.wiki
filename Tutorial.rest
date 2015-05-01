@@ -12,7 +12,7 @@ Download and install
 
 .. image:: http://i.imgur.com/na9CLed.png
 
-* Grab the most recent copy of the PothosSDR.exe installer from the `Downloads page`_.
+* Grab the most recent copy of the PothosSDR.exe installer from the `Downloads page`_
 * Run the installer and make **sure** to choose "Add PothosSDR to the system PATH"
 
 .. _`Downloads page`: http://downloads.myriadrf.org/builds/PothosSDR/
