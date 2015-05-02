@@ -21,13 +21,11 @@ The `Pothos project`_ is a complete data-flow framework for creating topologies 
 
 .. _`Pothos project`: https://github.com/pothosware/pothos/wiki
 
-* https://github.com/pothosware/pothos/wiki
-
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Download and install
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-.. image:: http://i.imgur.com/na9CLed.png
+.. image:: http://i.imgur.com/439SXp1.png
 
 * Grab the most recent copy of the PothosSDR.exe installer from the `Downloads page`_
 * Run the installer and make **sure** to choose "Add PothosSDR to the system PATH"
@@ -41,8 +39,6 @@ Getting started tutorial
 
 The `getting started tutorial`_ will guide users through downloading and installing the pre-built Windows Pothos SDR development environment. Users will make sure that their SDR devices are installed properly and can communicate with the environment. And finally, the tutorial will cover building a simple visualization application in the Pothos GUI. Lets get started!
 
-* https://github.com/pothosware/PothosSDR/wiki/Tutorial
-
 .. _`getting started tutorial`: https://github.com/pothosware/PothosSDR/wiki/Tutorial
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/simple_plotter.png
@@ -54,8 +50,6 @@ Developing new IP
 The `development guide`_ is for users interested in developing new processing blocks and hardware support modules.
 
 .. _`development guide`: https://github.com/pothosware/PothosSDR/wiki/Development
-
-* https://github.com/pothosware/PothosSDR/wiki/Development
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Help and support
