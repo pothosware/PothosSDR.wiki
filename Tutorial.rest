@@ -24,7 +24,7 @@ Recognizing your device
 
 .. image:: http://i.imgur.com/87e5Oib.png
 
-Once the development environment is setup,
+Once the development environment is installed,
 you should ensure that your SDR device is visible to the system.
 Typically this step involves installing system drivers (PCIe/USB)
 or configuring network interfaces, depending upon your device's PC interface.
