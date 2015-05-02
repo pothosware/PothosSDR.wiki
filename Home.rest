@@ -48,6 +48,16 @@ The `getting started tutorial`_ will guide users through downloading and install
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/simple_plotter.png
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Developing new IP
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+The `development guide`_ is for users interested in developing new processing blocks and hardware support modules.
+
+.. _`development guide`: https://github.com/pothosware/PothosSDR/wiki/Development
+
+* https://github.com/pothosware/PothosSDR/wiki/Development
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Help and support
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
