@@ -10,7 +10,7 @@ This tutorial will guide users through downloading and installing the pre-built 
 Download and install
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-.. image:: http://i.imgur.com/na9CLed.png
+.. image:: http://i.imgur.com/439SXp1.png
 
 * Grab the most recent copy of the PothosSDR.exe installer from the `Downloads page`_
 * Run the installer and make **sure** to choose "Add PothosSDR to the system PATH"
