@@ -5,7 +5,7 @@ Resources
 
 * `Supported software`_
 * `Download installer`_
-* `Getting started tutorial`_
+* `Getting started`_
 * `Pothos GUI tutorial`_
 * `Developing new IP`_
 * `Blocks coding guide`_
@@ -17,14 +17,16 @@ Projects
 
 * `Pothos project home`_
 * `Soapy SDR project`_
+* `GNU Radio support`_
 
 .. _`Home`: https://github.com/pothosware/PothosSDR/wiki
 .. _`Supported software`: https://github.com/pothosware/PothosSDR/wiki/Sources
 .. _`Download installer`: http://downloads.myriadrf.org/builds/PothosSDR/
-.. _`Getting started tutorial`: https://github.com/pothosware/PothosSDR/wiki/Tutorial
+.. _`Getting started`: https://github.com/pothosware/PothosSDR/wiki/Tutorial
 .. _`Pothos GUI tutorial`: https://github.com/pothosware/pothos-gui/wiki/Tutorial
 .. _`Developing new IP`: https://github.com/pothosware/PothosSDR/wiki/Development
 .. _`Blocks coding guide`: https://github.com/pothosware/pothos-library/wiki/BlocksCodingGuide 
 .. _`Pothos project home`: https://github.com/pothosware/pothos/wiki
 .. _`Soapy SDR project`: https://github.com/pothosware/SoapySDR/wiki
-.. _`Help and support`: https://github.com/pothosware/pothos/wiki/Support 
+.. _`Help and support`: https://github.com/pothosware/pothos/wiki/Support
+.. _`GNU Radio support`: https://github.com/pothosware/gnuradio/wiki
