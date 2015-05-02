@@ -4,6 +4,7 @@ Resources
 -----------------------------------------------------------------
 
 * `Supported software`_
+* `Download installer`_
 * `Getting started tutorial`_
 * `Pothos GUI tutorial`_
 * `Developing new IP`_
@@ -19,6 +20,7 @@ Projects
 
 .. _`Home`: https://github.com/pothosware/PothosSDR/wiki
 .. _`Supported software`: https://github.com/pothosware/PothosSDR/wiki/Sources
+.. _`Download installer`: http://downloads.myriadrf.org/builds/PothosSDR/
 .. _`Getting started tutorial`: https://github.com/pothosware/PothosSDR/wiki/Tutorial
 .. _`Pothos GUI tutorial`: https://github.com/pothosware/pothos-gui/wiki/Tutorial
 .. _`Developing new IP`: https://github.com/pothosware/PothosSDR/wiki/Development
