@@ -134,8 +134,11 @@ Further reading
 
 * Checkout the `Pothos GUI tutorial`_ to learn about instantiating and connecting blocks,
   inserting graphical widgets, and much more.
+* Looking for example topologies and demonstration applications?
+  Checkout projects on the `Pothos demos wiki page`_.
 * Interested in creating custom processing blocks or driver development?
   Checkout the `Developing IP wiki page`_.
 
 .. _`Pothos GUI tutorial`: https://github.com/pothosware/pothos-gui/wiki/Tutorial
+.. _`Pothos demos wiki page`: https://github.com/pothosware/pothos-demos/wiki
 .. _`Developing IP wiki page`: https://github.com/pothosware/PothosSDR/wiki/Development
