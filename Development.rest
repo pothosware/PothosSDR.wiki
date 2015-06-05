@@ -22,6 +22,12 @@ The Pothos SDR installer is built for the Release build type.
 Users must build their projects with "Release" or "RelWithDebInfo" set.
 Otherwise the resting libraries will not be ABI compatible.
 
+**Note on install prefix:**
+Users should select the same install prefix as the development environment
+so that the plugin modules can be automatically loaded.
+Set CMAKE_INSTALL_PREFIX either in the CMake GUI or on the command line.
+Example: -DCMAKE_INSTALL_PREFIX="C:\Program Files\PothosSDR"
+
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 C++ processing blocks
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
