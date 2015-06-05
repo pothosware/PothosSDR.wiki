@@ -10,6 +10,10 @@ To develop IP users must install `CMake`_ and Visual Studio 2012 or higher.
 
 .. _`CMake`: http://www.cmake.org/download/
 
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Visual Studio notes
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
 **Note on MSVC versions:**
 `Visual C++ ABI compatibility`_ changes between major releases.
 The Pothos SDR installer is available for several major releases of Visual Studio.
@@ -37,6 +41,7 @@ Command line example:
 
     cmake --build . --config RelWithDebInfo
     cmake --build . --config RelWithDebInfo --target install
+
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 C++ processing blocks
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
