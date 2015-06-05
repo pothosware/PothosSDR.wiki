@@ -17,6 +17,11 @@ The user should be careful to match the installer to their version of Visual Stu
 
 .. _`Visual C++ ABI compatibility`: https://en.wikipedia.org/wiki/Visual_C%2B%2B#Compatibility
 
+**Note on build types:**
+The Pothos SDR installer is built for the Release build type.
+Users must build their projects with "Release" or "RelWithDebInfo" set.
+Otherwise the resting libraries will not be ABI compatible.
+
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 C++ processing blocks
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
