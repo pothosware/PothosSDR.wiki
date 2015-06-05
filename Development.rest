@@ -17,23 +17,28 @@ The user should be careful to match the installer to their version of Visual Stu
 
 .. _`Visual C++ ABI compatibility`: https://en.wikipedia.org/wiki/Visual_C%2B%2B#Compatibility
 
-**Note on build types:**
-The Pothos SDR installer is built for the Release build type.
-Users must build their projects with "Release" or "RelWithDebInfo" set.
-Otherwise the resting libraries will not be ABI compatible.
-
 **Note on install prefix:**
 Users should select the same install prefix as the development environment
 so that the plugin modules can be automatically loaded.
 Pass the install prefix into the CMake GUI or via the command line.
 
-Example:
+Command line example:
 ::
 
     cd my_build_directory
     cmake path_to_source_directory ^
         -DCMAKE_INSTALL_PREFIX="C:/Program Files/PothosSDR"
 
+**Note on build types:**
+The Pothos SDR installer is built for the Release build type.
+Users must build their projects with "Release" or "RelWithDebInfo" set.
+Otherwise the resting libraries will not be ABI compatible.
+
+Command line example:
+::
+
+    cmake --build . --config RelWithDebInfo
+    cmake --build . --config RelWithDebInfo --target install
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 C++ processing blocks
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
