@@ -14,14 +14,20 @@ To develop IP users must install `CMake`_ and Visual Studio 2012 or higher.
 Visual Studio notes
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-**Note on MSVC versions:**
+#########################
+MSVC versions
+#########################
+
 `Visual C++ ABI compatibility`_ changes between major releases.
 The Pothos SDR installer is available for several major releases of Visual Studio.
 The user should be careful to match the installer to their version of Visual Studio.
 
 .. _`Visual C++ ABI compatibility`: https://en.wikipedia.org/wiki/Visual_C%2B%2B#Compatibility
 
-**Note on install prefix:**
+#########################
+Install prefix
+#########################
+
 Users should select the same install prefix as the development environment
 so that the plugin modules can be automatically loaded.
 Pass the install prefix into the CMake GUI or via the command line.
@@ -32,7 +38,10 @@ Command line example:
     cmake path_to_source_directory ^
         -DCMAKE_INSTALL_PREFIX="C:/Program Files/PothosSDR"
 
-**Note on build types:**
+#########################
+Build type
+#########################
+
 The Pothos SDR installer is built for the Release build type.
 Users must build their projects with "Release" or "RelWithDebInfo" set.
 Otherwise the resting libraries will not be ABI compatible.
