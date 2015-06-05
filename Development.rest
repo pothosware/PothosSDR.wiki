@@ -21,7 +21,6 @@ The user should be careful to match the installer to their version of Visual Stu
 Users should select the same install prefix as the development environment
 so that the plugin modules can be automatically loaded.
 Pass the install prefix into the CMake GUI or via the command line.
-
 Command line example:
 ::
 
@@ -33,7 +32,6 @@ Command line example:
 The Pothos SDR installer is built for the Release build type.
 Users must build their projects with "Release" or "RelWithDebInfo" set.
 Otherwise the resting libraries will not be ABI compatible.
-
 Command line example:
 ::
 
