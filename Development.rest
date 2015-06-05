@@ -10,6 +10,8 @@ To develop IP users must install `CMake`_ and Visual Studio 2012 or higher.
 
 .. _`CMake`: http://www.cmake.org/download/
 
+.. contents:: Table of contents
+
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Visual Studio notes
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
