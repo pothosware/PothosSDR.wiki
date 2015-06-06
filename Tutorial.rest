@@ -78,8 +78,8 @@ Launch Pothos GUI
 
 Lets get started by visualizing sample data from the SDR device!
 
-At the root of the SDR development environment, there is a launcher shortcut for Pothos GUI.
-To launch Pothos GUI, open C:\\PothosSDR in the windows explorer and double click on the PothosGui.exe launcher:
+Launch the Pothos GUI from the start menu or Desktop short-cut (this was an installer option).
+Or open C:\\PothosSDR\\bin in the windows explorer and double click on the PothosGui.exe launcher:
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/pothos_launch.png
 
