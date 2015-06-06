@@ -13,10 +13,11 @@ Download and install
 .. image:: http://i.imgur.com/439SXp1.png
 
 * Grab the most recent copy of the PothosSDR.exe installer from the `Downloads page`_
-* Run the installer and make **sure** to choose "Add PothosSDR to the system PATH"
+* Run the installer and make **sure** to choose `Add PothosSDR to the system PATH`_
 * For the sake of simplicity, the tutorial uses an install path of C:\\PothosSDR
 
 .. _`Downloads page`: http://downloads.myriadrf.org/builds/PothosSDR/
+.. _`Add PothosSDR to the system PATH`: http://i.imgur.com/pC9uKY6.png
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Recognizing your device
