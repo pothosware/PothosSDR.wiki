@@ -18,6 +18,8 @@ Everything in the pre-built environment is built on top of freely available open
 * `Hack RF device driver`_
 * `USRP device driver`_
 * `UmTRX device driver`_
+* `OsmoSDR device driver`_
+* `Airspy device driver`_
 
 .. _`Pothos data-flow framework`: https://github.com/pothosware/pothos/wiki
 .. _`Pothos development GUI`: https://github.com/pothosware/pothos-gui/wiki
@@ -31,6 +33,8 @@ Everything in the pre-built environment is built on top of freely available open
 .. _`Hack RF device driver`: https://github.com/mossmann/hackrf/wiki
 .. _`USRP device driver`: https://github.com/EttusResearch/uhd/wiki
 .. _`UmTRX device driver`: http://umtrx.org/
+.. _`OsmoSDR device driver`: http://sdr.osmocom.org/trac/
+.. _`Airspy device driver`: http://airspy.com/
 
 **Note:** Additional hardware drivers can be easily included into the development environment
 provided they are already supported in Windows and have a Soapy SDR plugin module.
