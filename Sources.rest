@@ -10,6 +10,7 @@ Everything in the pre-built environment is built on top of freely available open
 * `Pothos development GUI`_
 * `Pothos display widgets`_
 * `Pothos SDR interface blocks`_
+* `Pothos communications toolkit`_
 * `Poco C++ libraries`_
 * `GNU Radio processing blocks`_
 * `Soapy SDR abstraction library`_
@@ -20,11 +21,13 @@ Everything in the pre-built environment is built on top of freely available open
 * `UmTRX device driver`_
 * `OsmoSDR device driver`_
 * `Airspy device driver`_
+* `Miri SDR device driver`_
 
 .. _`Pothos data-flow framework`: https://github.com/pothosware/pothos/wiki
 .. _`Pothos development GUI`: https://github.com/pothosware/pothos-gui/wiki
 .. _`Pothos display widgets`: https://github.com/pothosware/pothos-widgets/wiki
 .. _`Pothos SDR interface blocks`: https://github.com/pothosware/pothos-sdr/wiki
+.. _`Pothos communications toolkit`: https://github.com/pothosware/pothos-comms/wiki
 .. _`Poco C++ libraries`: http://pocoproject.org/
 .. _`GNU Radio processing blocks`: https://github.com/pothosware/gnuradio/wiki
 .. _`Soapy SDR abstraction library`: https://github.com/pothosware/SoapySDR/wiki
@@ -35,6 +38,7 @@ Everything in the pre-built environment is built on top of freely available open
 .. _`UmTRX device driver`: http://umtrx.org/
 .. _`OsmoSDR device driver`: http://sdr.osmocom.org/trac/
 .. _`Airspy device driver`: http://airspy.com/
+.. _`Miri SDR device driver`: http://cgit.osmocom.org/libmirisdr/
 
 **Note:** Additional hardware drivers can be easily included into the development environment
 provided they are already supported in Windows and have a Soapy SDR plugin module.
