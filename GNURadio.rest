@@ -7,6 +7,8 @@ This allows the GNU Radio blocks to be used within the Pothos framework API and 
 However, with some additional python dependencies,
 users can use stock GNU Radio with the GNU Radio companion as well.
 
+.. contents:: Table of contents
+
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Notes about the installer
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
