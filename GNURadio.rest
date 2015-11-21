@@ -1,0 +1,59 @@
+==================================================
+Bundled GNU Radio and GrOsmoSDR
+==================================================
+
+GNU Radio and GrOsmoSDR are bundled with the PothosSDR installer.
+This allows the GNU Radio blocks to be used within the Pothos framework API and GUI.
+However, with some additional python dependencies,
+users can use stock GNU Radio with the GNU Radio companion as well.
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Notes about the installer
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+* The installer is built for 64-bit Windows.
+* Build configuration is RelWithDebInfo (compatible with Release mode builds).
+* We provide installers for MSVC 2012 and 2013
+  and eventually 2015 when Qt5 installers are available
+* Boost runtime DLLs are included with the installer.
+  Users developing C++ GR blocks will need boost development files.
+* GnuRadio is build against Python2.7.
+  We will probably switch to Python3 when its officially supported.
+* GrQtGUI is not included in the installer.
+  Pothos GUI and plotters are based around Qt5,
+  and the PothosSDR installer includes Qt5 runtime.
+  We will be able to build GrQtGUI when GNU Radio switches to Qt5. 
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Install dependencies
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+**1) Install Python2.7**: https://www.python.org/downloads/
+
+**2) Install Cheetah templates**:
+::
+
+    C:\Python27\Scripts\pip.exe install cheetah
+
+**3) Download PyGTK, WxPython, LXML, and Numpy wheel files for amd64**
+
+* http://www.lfd.uci.edu/~gohlke/pythonlibs/#pygtk
+* http://www.lfd.uci.edu/~gohlke/pythonlibs/#wxpython
+* http://www.lfd.uci.edu/~gohlke/pythonlibs/#lxml
+* http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy
+
+**4) And install all wheel files with Pip**:
+::
+
+    C:\Python27\Scripts\pip.exe install <path to each whl file>
+
+**5) Install GTK+ Runtime for 64-bit**
+
+Download and install the 64-bit GTK+ runtime, make sure it matches the PyGTK version number:
+
+* http://lvserver.ugent.be/gtk-win64/gtk2-runtime/
+* http://lvserver.ugent.be/gtk-win64/gtk2-runtime/gtk2-runtime-2.22.1-2014-02-01-ts-win64.exe
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Set environment paths
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
