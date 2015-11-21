@@ -10,6 +10,7 @@ Resources
 * `Demo applications`_
 * `Developing new IP`_
 * `Blocks coding guide`_
+* `Bundled GNURadio`_
 * `Help and support`_
 
 -----------------------------------------------------------------
@@ -32,3 +33,4 @@ Projects
 .. _`Soapy SDR project`: https://github.com/pothosware/SoapySDR/wiki
 .. _`Help and support`: https://github.com/pothosware/pothos/wiki/Support
 .. _`GNU Radio support`: https://github.com/pothosware/gnuradio/wiki
+.. _`Bundled GNURadio`: https://github.com/pothosware/PothosSDR/wiki/GNURadio
