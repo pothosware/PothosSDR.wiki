@@ -50,9 +50,7 @@ Install dependencies
 **5) Install GTK+ Runtime for 64-bit**
 
 Download and install the 64-bit GTK+ runtime, make sure it matches the PyGTK version number:
-
-* http://lvserver.ugent.be/gtk-win64/gtk2-runtime/
-* http://lvserver.ugent.be/gtk-win64/gtk2-runtime/gtk2-runtime-2.22.1-2014-02-01-ts-win64.exe
+http://lvserver.ugent.be/gtk-win64/gtk2-runtime/
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Set environment paths
