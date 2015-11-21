@@ -1,5 +1,5 @@
 ==================================================
-Bundled GNU Radio and GrOsmoSDR
+Bundled GNURadio + GrOsmoSDR
 ==================================================
 
 GNU Radio and GrOsmoSDR are bundled with the PothosSDR installer.
@@ -57,3 +57,12 @@ Download and install the 64-bit GTK+ runtime, make sure it matches the PyGTK ver
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Set environment paths
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Several environment variables must be set in order to use GNURadio runtime, companion, and python modules:
+ 
+* The installer should automatically set the **GRC_BLOCKS_PATH**.
+* Follow the notes about setting the **PATH** from the `tutorial`_.
+* Set the **PYTHONPATH** to include the GNURadio modules,
+  typically this is "C:/Program Files/PothosSDR/lib/site-packages".
+
+.. _`tutorial`: https://github.com/pothosware/PothosSDR/wiki/Tutorial
