@@ -52,6 +52,17 @@ Install dependencies
 Download and install the 64-bit GTK+ runtime, make sure it matches the PyGTK version number:
 http://lvserver.ugent.be/gtk-win64/gtk2-runtime/
 
+**6) A quick import test**
+
+Make sure the following import tests work before continuing:
+::
+
+    C:\Python27\python.exe -c "import Cheetah"
+    C:\Python27\python.exe -c "import gtk"
+    C:\Python27\python.exe -c "import wx"
+    C:\Python27\python.exe -c "import lxml"
+    C:\Python27\python.exe -c "import numpy"
+
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Set environment paths
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -64,3 +75,9 @@ Several environment variables must be set in order to use GNURadio runtime, comp
   typically this is "C:/Program Files/PothosSDR/lib/site-packages".
 
 .. _`tutorial`: https://github.com/pothosware/PothosSDR/wiki/Tutorial
+
+
+Make sure the following import tests work before continuing:
+::
+
+    C:\Python27\python.exe -c "from gnuradio import gr"
