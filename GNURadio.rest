@@ -80,7 +80,7 @@ Several environment variables must be set in order to use GNURadio runtime, comp
 Make sure the following commands work before continuing:
 ::
 
-    C:\Program Files\PothosSDR\bin\gnuradio-config-info.exe
+    gnuradio-config-info.exe
     C:\Python27\python.exe -c "from gnuradio import gr"
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -90,6 +90,6 @@ Run GNURadio Companion
 Invoke the GNURadio Companion:
 ::
 
-    C:\Program Files\PothosSDR\bin\gnuradio-companion.py
+    gnuradio-companion.py
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/bundled_gr.png
