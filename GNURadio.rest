@@ -15,8 +15,8 @@ users can use stock GNU Radio with the GNU Radio companion as well.
 Notes about the installer
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* The installer is built for 64-bit Windows.
-* Build configuration is RelWithDebInfo (compatible with Release mode builds).
+* The installer is built for 64-bit Windows (amd64).
+* The build configuration is RelWithDebInfo (compatible with Release mode builds).
 * We provide installers for MSVC 2012 and 2013
   and eventually 2015 when Qt5 installers are available
 * Boost runtime DLLs are included with the installer.
@@ -28,9 +28,14 @@ Notes about the installer
   and the PothosSDR installer includes Qt5 runtime.
   We will be able to build GrQtGUI when GNU Radio switches to Qt5. 
 
+
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Installation instructions
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Install dependencies
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 **0) Install PothosSDR environment**: https://github.com/pothosware/PothosSDR/wiki/Tutorial
 
@@ -69,9 +74,9 @@ Make sure the following import tests work before continuing:
     C:\Python27\python.exe -c "import lxml"
     C:\Python27\python.exe -c "import numpy"
 
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Set environment paths
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Several environment variables must be set in order to use GNURadio runtime, companion, and python modules:
  
@@ -89,13 +94,46 @@ Make sure the following commands work before continuing:
     gnuradio-config-info.exe
     C:\Python27\python.exe -c "from gnuradio import gr"
 
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 GNURadio Companion
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Invoke the GNURadio Companion:
 ::
 
     gnuradio-companion.py
 
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Getting involved
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+Supporting this project relies on community help to test the installer and to report bugs.
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Reporting problems
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Found a bug? having a problem? Let us know: https://github.com/pothosware/pothos/wiki/Support
+
+If you think the bug is narrowed down to a specific software package,
+post an issue to the `PothosSDR issue tracker`_ and to the relevant package's issue tracker as well.
+This helps us to coordinate to fix issues.
+We don't want to lose track of an issues or problems that may have been resolved.
+
+.. _`PothosSDR issue tracker`: https://github.com/pothosware/PothosSDR/issues
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Upstreaming patches
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+We tend to collect a lot of patches the PothosSDR this installer, you can find them here:
+https://github.com/pothosware/PothosSDR/tree/master/patches
+Typically we add conditional ifdef and build checks to account for the MSVC compiler differences.
+Therefore, most of the patches are very small and non-breaking for the standard GCC compiler usage.
+
+Ideally, the patches/ directory should be empty.
+We are looking for volunteers; anyone who can apply a patch,
+test the patch on a standard Linux/GCC box,
+and get the patch upstreamed to its respective project.
+This can helps others who build with the MSVC compiler from duplicating the same fixes,
+and makes building future PothosSDR installers more manageable.
