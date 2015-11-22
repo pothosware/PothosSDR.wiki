@@ -37,23 +37,26 @@ Installation instructions
 Install dependencies
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-**0) Install PothosSDR environment**: https://github.com/pothosware/PothosSDR/wiki/Tutorial
+**1) Install PothosSDR environment**
 
-**1) Install Python2.7**: https://www.python.org/downloads/
+Follow the tutorial for download, install, and device instructions:
+https://github.com/pothosware/PothosSDR/wiki/Tutorial
 
-**2) Install Cheetah templates**:
+**2) Install Python2.7**: https://www.python.org/downloads/
+
+**3) Install Cheetah templates**:
 ::
 
     C:\Python27\Scripts\pip.exe install cheetah
 
-**3) Download PyGTK, WxPython, LXML, and Numpy wheel files for amd64**
+**4) Download PyGTK, WxPython, LXML, and Numpy wheel files for amd64**
 
 * http://www.lfd.uci.edu/~gohlke/pythonlibs/#pygtk
 * http://www.lfd.uci.edu/~gohlke/pythonlibs/#wxpython
 * http://www.lfd.uci.edu/~gohlke/pythonlibs/#lxml
 * http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy
 
-**4) And install all wheel files with Pip**:
+And install all wheel files with Pip:
 ::
 
     C:\Python27\Scripts\pip.exe install <path to each whl file>
