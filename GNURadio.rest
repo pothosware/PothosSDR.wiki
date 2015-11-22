@@ -7,6 +7,8 @@ This allows the GNU Radio blocks to be used within the Pothos framework API and 
 However, with some additional python dependencies,
 users can use stock GNU Radio with the GNU Radio companion as well.
 
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/bundled_gr.png
+
 .. contents:: Table of contents
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -29,6 +31,8 @@ Notes about the installer
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Install dependencies
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+**0) Install PothosSDR environment**: https://github.com/pothosware/PothosSDR/wiki/Tutorial
 
 **1) Install Python2.7**: https://www.python.org/downloads/
 
@@ -86,7 +90,7 @@ Make sure the following commands work before continuing:
     C:\Python27\python.exe -c "from gnuradio import gr"
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Run GNURadio Companion
+GNURadio Companion
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Invoke the GNURadio Companion:
@@ -94,4 +98,4 @@ Invoke the GNURadio Companion:
 
     gnuradio-companion.py
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/bundled_gr.png
+
