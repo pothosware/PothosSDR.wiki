@@ -119,6 +119,9 @@ Double click on the source block, and enter the desired device arguments,
 sample rate, gain, and tune frequency.
 Device arguments are key/value pairs used to identify a specific device.
 If this is the only SDR device on the system, then empty brackets "{}" will suffice.
+Read more about the block properties on the `SDR blocks tutorial`_.
+
+.. _`SDR blocks tutorial`: https://github.com/pothosware/pothos-sdr/wiki/Tutorial
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/properties_panel.png
 
