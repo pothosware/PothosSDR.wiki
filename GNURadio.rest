@@ -39,10 +39,15 @@ Install dependencies
 
 **1) Install PothosSDR environment**
 
-Follow the tutorial for download, install, and device instructions:
-https://github.com/pothosware/PothosSDR/wiki/Tutorial
+Follow the download and install instructions from the `PothosSDR tutorial`_.
+We highly recommend following the "recognizing your device" instructions as well.
+The Pothos GUI instructions are optional, but they might be worth trying out.
 
-**2) Install Python2.7**: https://www.python.org/downloads/
+.. _`PothosSDR tutorial`: https://github.com/pothosware/PothosSDR/wiki/Tutorial
+
+**2) Install Python2.7 for amd64**
+
+* https://www.python.org/downloads/
 
 **3) Install Cheetah templates**:
 ::
