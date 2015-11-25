@@ -2,10 +2,10 @@
 Bundled GNURadio + GrOsmoSDR
 ==================================================
 
-GNU Radio and GrOsmoSDR are bundled with the PothosSDR installer.
+GNU Radio and GrOsmoSDR are bundled with the PothosSDR Windows installer.
 This allows the GNU Radio blocks to be used within the Pothos framework API and GUI.
 However, with some additional python dependencies,
-users can use stock GNU Radio with the GNU Radio companion as well.
+users can use stock GNU Radio with the GNU Radio companion on a Windows OS.
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/bundled_gr.png
 
