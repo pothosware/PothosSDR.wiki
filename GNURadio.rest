@@ -54,8 +54,9 @@ The Pothos GUI instructions are optional, but they might be worth trying out.
 
     C:\Python27\Scripts\pip.exe install cheetah
 
-**4) Download PyGTK, WxPython, LXML, and Numpy wheel files for amd64**
+**4) Download OpenGL, PyGTK, WxPython, LXML, and Numpy wheel files for amd64**
 
+* http://www.lfd.uci.edu/~gohlke/pythonlibs/#pyopengl
 * http://www.lfd.uci.edu/~gohlke/pythonlibs/#pygtk
 * http://www.lfd.uci.edu/~gohlke/pythonlibs/#wxpython
 * http://www.lfd.uci.edu/~gohlke/pythonlibs/#lxml
@@ -77,6 +78,7 @@ Make sure the following import tests work before continuing:
 ::
 
     C:\Python27\python.exe -c "import Cheetah"
+    C:\Python27\python.exe -c "import OpenGL"
     C:\Python27\python.exe -c "import gtk"
     C:\Python27\python.exe -c "import wx"
     C:\Python27\python.exe -c "import lxml"
