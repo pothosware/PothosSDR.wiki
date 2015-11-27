@@ -77,6 +77,8 @@ and require that you close the terminal and re-run the script:
 
     C:\Python27\python.exe GNURadioHelper.py
 
+As an **alternative** to the automatic instructions, we also provide manual instructions below.
+
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Install dependencies (manual)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
