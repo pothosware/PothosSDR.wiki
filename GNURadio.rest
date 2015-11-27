@@ -42,7 +42,7 @@ The Pothos GUI instructions are optional, but they might be worth trying out.
 
 **2) Install Python2.7 for amd64**
 
-* https://www.python.org/downloads/
+* https://www.python.org/downloads/windows/
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Set environment paths
@@ -56,6 +56,17 @@ Several environment variables must be set in order to use GNURadio runtime, comp
   typically this is "C:/Program Files/PothosSDR/lib/site-packages".
 
 .. _`tutorial`: https://github.com/pothosware/PothosSDR/wiki/Tutorial
+
+Make sure that the new python path shows up in the following list:
+::
+
+    C:\Python27\python.exe -c "import sys; print('\n'.join(sys.path))"
+
+Make sure the following commands work before continuing:
+::
+
+    gnuradio-config-info.exe
+    C:\Python27\python.exe -c "from gnuradio import gr"
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Install dependencies (automatic)
