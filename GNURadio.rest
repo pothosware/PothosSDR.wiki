@@ -28,14 +28,9 @@ Notes about the installer
   and the PothosSDR installer includes Qt5 runtime.
   We will be able to build GrQtGUI when GNU Radio switches to Qt5. 
 
-
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Installation instructions
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Install dependencies
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 **1) Install PothosSDR environment**
 
@@ -48,41 +43,6 @@ The Pothos GUI instructions are optional, but they might be worth trying out.
 **2) Install Python2.7 for amd64**
 
 * https://www.python.org/downloads/
-
-**3) Install Cheetah templates**:
-::
-
-    C:\Python27\Scripts\pip.exe install cheetah
-
-**4) Download OpenGL, PyGTK, WxPython, LXML, and Numpy wheel files for amd64**
-
-* http://www.lfd.uci.edu/~gohlke/pythonlibs/#pyopengl
-* http://www.lfd.uci.edu/~gohlke/pythonlibs/#pygtk
-* http://www.lfd.uci.edu/~gohlke/pythonlibs/#wxpython
-* http://www.lfd.uci.edu/~gohlke/pythonlibs/#lxml
-* http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy
-
-And install all wheel files with Pip:
-::
-
-    C:\Python27\Scripts\pip.exe install <path to each whl file>
-
-**5) Install GTK+ Runtime for 64-bit**
-
-Download and install the 64-bit GTK+ runtime, make sure it matches the PyGTK version number:
-http://lvserver.ugent.be/gtk-win64/gtk2-runtime/
-
-**6) A quick import test**
-
-Make sure the following import tests work before continuing:
-::
-
-    C:\Python27\python.exe -c "import Cheetah"
-    C:\Python27\python.exe -c "import OpenGL"
-    C:\Python27\python.exe -c "import gtk"
-    C:\Python27\python.exe -c "import wx"
-    C:\Python27\python.exe -c "import lxml"
-    C:\Python27\python.exe -c "import numpy"
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Set environment paths
@@ -97,16 +57,64 @@ Several environment variables must be set in order to use GNURadio runtime, comp
 
 .. _`tutorial`: https://github.com/pothosware/PothosSDR/wiki/Tutorial
 
-Make sure that the new python path shows up in the following list:
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Install dependencies (automatic)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+We provide a Python script called GNURadioHelper.py that
+checks the version of python, looks for various runtime libraries,
+and test imports various python modules.
+When a dependency is missing,
+the script automatically downloads and installs the missing dependency,
+or prints out a helpful message to guide the user.
+
+.. _`GNURadioHelper script`: https://github.com/pothosware/PothosSDR/blob/master/GNURadioHelper.py
+
+Download and run the `GNURadioHelper script`_.
+Some dependencies make modifications to the system PATH,
+and require that you close the terminal and re-run the script:
 ::
 
-    C:\Python27\python.exe -c "import sys; print('\n'.join(sys.path))"
+    C:\Python27\python.exe GNURadioHelper.py
 
-Make sure the following commands work before continuing:
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Install dependencies (manual)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+**1) Install Cheetah templates**:
 ::
 
-    gnuradio-config-info.exe
-    C:\Python27\python.exe -c "from gnuradio import gr"
+    C:\Python27\Scripts\pip.exe install cheetah
+
+**2) Download OpenGL, PyGTK, WxPython, LXML, and Numpy wheel files for amd64**
+
+* http://www.lfd.uci.edu/~gohlke/pythonlibs/#pyopengl
+* http://www.lfd.uci.edu/~gohlke/pythonlibs/#pygtk
+* http://www.lfd.uci.edu/~gohlke/pythonlibs/#wxpython
+* http://www.lfd.uci.edu/~gohlke/pythonlibs/#lxml
+* http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy
+
+And install all wheel files with Pip:
+::
+
+    C:\Python27\Scripts\pip.exe install <path to each whl file>
+
+**3) Install GTK+ Runtime for 64-bit**
+
+Download and install the 64-bit GTK+ runtime, make sure it matches the PyGTK version number:
+http://lvserver.ugent.be/gtk-win64/gtk2-runtime/
+
+**4) A quick import test**
+
+Make sure the following import tests work before continuing:
+::
+
+    C:\Python27\python.exe -c "import Cheetah"
+    C:\Python27\python.exe -c "import OpenGL"
+    C:\Python27\python.exe -c "import gtk"
+    C:\Python27\python.exe -c "import wx"
+    C:\Python27\python.exe -c "import lxml"
+    C:\Python27\python.exe -c "import numpy"
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 GNURadio Companion
