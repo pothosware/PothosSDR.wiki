@@ -129,6 +129,10 @@ Make sure the following import tests work before continuing:
     C:\Python27\python.exe -c "import lxml"
     C:\Python27\python.exe -c "import numpy"
 
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Application notes
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 GNURadio Companion
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -136,7 +140,48 @@ GNURadio Companion
 Invoke the GNURadio Companion:
 ::
 
-    gnuradio-companion.py
+    gnuradio-companion
+
+Ignore the following warnings:
+
+* GtkWarning: Could not find the icon 'gnuradio-grc'.
+  The 'hicolor' theme was not found either, perhaps you need to install it.
+* UserWarning: You don't have the C version of NameMapper installed!
+  I'm disabling Cheetah's useStackFrames option as it is painfully slow with the Python version of NameMapper.
+  You should get a copy of Cheetah with the compiled C version of NameMapper.
+
+Other known issues:
+
+* Blocks cannot be dragged and dropped from the block tree to the graph editor.
+  The reason is unknown, but it appears to be an issue with GTK+ and not an issue with GRC itself.
+  The work-around is to double click on a block in the tree to add it to the editor.
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+GrOsmoSDR blocks
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Most folks will use the GrOsmoSDR source and sink blocks
+to interface with their SDR device.
+Because the GrOsmoSDR blocks are compiled with
+support for as many devices as possible,
+its best practice to specify specifically what device driver to invoke
+in the device arguments parameter.
+For example, to use the first HackRF attached to your system,
+set the device arguments parameter to "hackrf=0".
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Developing blocks
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+The PothosSDR installer does not provide a complete development environment.
+You will also need the following to develop GNU Radio blocks:
+
+* CMake: https://cmake.org/download/
+* Swigwin: http://www.swig.org/download.html
+* MSVC (match the installer's version)
+* Boost development files: http://sourceforge.net/projects/boost/files/boost-binaries/
+  * Also match the installer's copy of boost runtime in bin/boost*.dll
+* Read more: https://github.com/pothosware/PothosSDR/wiki/Development
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Getting involved
