@@ -79,7 +79,7 @@ When a dependency is missing,
 the script automatically downloads and installs the missing dependency,
 or prints out a helpful message to guide the user.
 
-.. _`GNURadioHelper script`: https://github.com/pothosware/PothosSDR/blob/master/Scripts/GNURadioHelper.py
+.. _`GNURadioHelper script`: https://raw.githubusercontent.com/pothosware/PothosSDR/master/Scripts/GNURadioHelper.py
 
 Download and run the `GNURadioHelper script`_.
 Some dependencies make modifications to the system PATH,
