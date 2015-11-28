@@ -181,7 +181,9 @@ You will also need the following to develop GNU Radio blocks:
 * Swigwin: http://www.swig.org/download.html
 * MSVC (match the installer's version)
 * Boost development files: http://sourceforge.net/projects/boost/files/boost-binaries/
+
   * Also match the installer's copy of boost runtime in bin/boost*.dll
+
 * Read more: https://github.com/pothosware/PothosSDR/wiki/Development
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
