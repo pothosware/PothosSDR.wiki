@@ -164,10 +164,11 @@ Most folks will use the GrOsmoSDR source and sink blocks
 to interface with their SDR device.
 Because the GrOsmoSDR blocks are compiled with
 support for as many devices as possible,
-its best practice to specify specifically what device driver to invoke
-in the device arguments parameter.
+its best practice to specify specifically which device driver to invoke.
 For example, to use the first HackRF attached to your system,
 set the device arguments parameter to "hackrf=0".
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/osmo_source_hackrf.png
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Developing blocks
