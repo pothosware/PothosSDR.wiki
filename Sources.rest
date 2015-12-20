@@ -13,6 +13,7 @@ Everything in the pre-built environment is built on top of freely available open
 * `Pothos communications toolkit`_
 * `Poco C++ libraries`_
 * `GNU Radio processing blocks`_
+* `GrOsmoSDR source/sink blocks`_
 * `Soapy SDR abstraction library`_
 * `RTL SDR device driver`_
 * `Blade RF device driver`_
@@ -22,6 +23,8 @@ Everything in the pre-built environment is built on top of freely available open
 * `OsmoSDR device driver`_
 * `Airspy device driver`_
 * `Miri SDR device driver`_
+* `MuparserX evaluator`_
+* `Spuce filter designer`_
 
 .. _`Pothos data-flow framework`: https://github.com/pothosware/pothos/wiki
 .. _`Pothos development GUI`: https://github.com/pothosware/pothos-gui/wiki
@@ -30,6 +33,7 @@ Everything in the pre-built environment is built on top of freely available open
 .. _`Pothos communications toolkit`: https://github.com/pothosware/pothos-comms/wiki
 .. _`Poco C++ libraries`: http://pocoproject.org/
 .. _`GNU Radio processing blocks`: https://github.com/pothosware/gnuradio/wiki
+.. _`GrOsmoSDR source/sink blocks`: http://sdr.osmocom.org/trac/wiki/GrOsmoSDR
 .. _`Soapy SDR abstraction library`: https://github.com/pothosware/SoapySDR/wiki
 .. _`RTL SDR device driver`: http://sdr.osmocom.org/trac/wiki/rtl-sdr
 .. _`Blade RF device driver`: https://github.com/Nuand/bladeRF/wiki
@@ -39,6 +43,8 @@ Everything in the pre-built environment is built on top of freely available open
 .. _`OsmoSDR device driver`: http://sdr.osmocom.org/trac/
 .. _`Airspy device driver`: http://airspy.com/
 .. _`Miri SDR device driver`: http://cgit.osmocom.org/libmirisdr/
+.. _`MuparserX evaluator`: http://muparserx.beltoforion.de/
+.. _`Spuce filter designer`: https://github.com/audiofilter/spuce/blob/master/README.md
 
 **Note:** Additional hardware drivers can be easily included into the development environment
 provided they are already supported in Windows and have a Soapy SDR plugin module.
