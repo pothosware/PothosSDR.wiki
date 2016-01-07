@@ -11,6 +11,11 @@ The goal is to help users to get started quickly without the need for downloadin
 Checkout the `sources wiki page`_ for a list of available software in the pre-built environment
 and links to the source code for the various software packages.
 
+**GNURadio/GRC/OsmoSDR users:**
+Interested in using GNURadio-companion and OsmoSDR source and sink blocks?
+Checkout the `bundled GNURadio instructions`_ for a step-by-step guide.
+
+.. _`bundled GNURadio instructions`: https://github.com/pothosware/PothosSDR/wiki/GNURadio
 .. _`sources wiki page`: https://github.com/pothosware/PothosSDR/wiki/Sources
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
