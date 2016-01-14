@@ -17,8 +17,7 @@ Notes about the installer
 
 * The installer is built for 64-bit Windows (amd64).
 * The build configuration is RelWithDebInfo (compatible with Release mode builds).
-* We provide installers for MSVC 2012 and 2013
-  and eventually 2015 when Qt5 installers are available
+* We provide installers for development with MSVC 2012, 2013, and 2015
 * Boost runtime DLLs are included with the installer.
   Users developing C++ GR blocks will need boost development files.
 * GnuRadio is build against Python2.7.
