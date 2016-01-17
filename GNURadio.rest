@@ -137,8 +137,8 @@ GNURadio Configuration
 To use portaudio you first need to edit config in %appdata%\.gnuradio\config.conf (if the folder doesn't exist then create it) so it will look like this:
 ::
 
-[audio]
-audio_module = portaudio
+    [audio]
+    audio_module = portaudio
 
 no lets check and see if the config was loaded
 
