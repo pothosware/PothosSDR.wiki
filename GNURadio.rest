@@ -136,21 +136,28 @@ GNURadio Configuration
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 To use portaudio you first need to edit config in %appdata%\.gnuradio\config.conf (if the folder doesn't exist then create it) so it will look like this:
 ::
-[audio]
 
+[audio]
 audio_module = portaudio
 
 no lets check and see if the config was loaded
 
 First check if PothosSDR Prefix exist: 
 ::
+
 gnuradio-config-info --prefix
 
 you should get something like this: 
 ::
+
 C:\Program Files\PothosSDR
 
 now check if config got loaded
+::
+
+python -c "from gnuradio import gr; print gr.prefs().to_string()"
+
+and you should see domething like this: 
 ::
 
 [audio_portaudio]
