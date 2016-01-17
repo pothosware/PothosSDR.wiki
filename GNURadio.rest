@@ -131,6 +131,64 @@ Make sure the following import tests work before continuing:
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Application notes
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+GNURadio Configuration
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+To use portaudio you first need to edit config in %appdata%\.gnuradio\config.conf (if the folder doesn't exist then create it) so it will look like this:
+::
+[audio]
+
+audio_module = portaudio
+
+no lets check and see if the config was loaded
+
+First check if PothosSDR Prefix exist: 
+::
+gnuradio-config-info --prefix
+
+you should get something like this: 
+::
+C:\Program Files\PothosSDR
+
+now check if config got loaded
+::
+
+[audio_portaudio]
+verbose = false
+
+[controlport]
+edges_list = False
+on = False
+
+[default]
+max_messages = 8192
+verbose = False
+
+[grc]
+canvas_default_size = 1280,1024
+canvas_font_size = 8
+global_blocks_path = C:\PothosSDR\share\gnuradio\grc\blocks
+local_blocks_path = 
+xterm_executable = xterm
+
+[log]
+debug_file = stderr
+debug_level = emerg
+log_file = stdout
+log_level = debug
+
+[modtool]
+newmod_path = C:\PothosSDR\share\gnuradio\modtool\gr-newmod
+
+[perfcounters]
+clock = thread
+export = False
+on = False
+
+[wxgui]
+fft_rate = 15
+frame_decim = 1
+style = auto
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 GNURadio Companion
