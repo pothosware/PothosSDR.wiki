@@ -200,6 +200,13 @@ and you should see something like this:
     frame_decim = 1
     style = auto
 
+
+Now just open config.conf (if the file doesn't exist create it) in you favourite text editor and add:
+::
+    [audio]
+    audio_module = portaudio
+
+save the file and run gnuradio 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 GNURadio Companion
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
