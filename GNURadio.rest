@@ -206,7 +206,9 @@ Now just open config.conf (if the file doesn't exist create it) in you favourite
     [audio]
     audio_module = portaudio
 
-save the file and run gnuradio 
+Save the file and run gnuradio 
+
+
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 GNURadio Companion
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
