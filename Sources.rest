@@ -89,12 +89,14 @@ GNU Radio applications
 * `VOLK kernels`_
 * `GNURadio & GRC`_
 * `GrOsmoSDR blocks`_
-* `GQRX radio GUI`_
+* `Gr-RDS blocks`_
+* `GQRX receiver GUI`_
 
 .. _`VOLK kernels`: http://libvolk.org/
 .. _`GNURadio & GRC`: http://gnuradio.org/redmine/projects/gnuradio/wiki
 .. _`GrOsmoSDR blocks`: http://sdr.osmocom.org/trac/wiki/GrOsmoSDR
-.. _`GQRX radio GUI`: http://gqrx.dk/
+.. _`Gr-RDS blocks`: https://github.com/bastibl/gr-rds.git
+.. _`GQRX receiver GUI`: http://gqrx.dk/
 
 #####################################
 Various dependencies
