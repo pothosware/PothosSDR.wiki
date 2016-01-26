@@ -6,15 +6,38 @@ Available software packages
 
 Everything in the pre-built environment is built on top of freely available open-source software. Here is a list of software and device drivers included in the environment. Note that not all dependencies are listed:
 
+.. contents:: Available software table of contents
+
+#####################################
+Pothos framework and toolkits
+#####################################
+
 * `Pothos data-flow framework`_
-* `Pothos development GUI`_
-* `Pothos display widgets`_
-* `Pothos SDR interface blocks`_
-* `Pothos communications toolkit`_
-* `Poco C++ libraries`_
-* `GNU Radio processing blocks`_
-* `GrOsmoSDR source/sink blocks`_
-* `Soapy SDR abstraction library`_
+* `General blocks`_
+* `Comms/DSP blocks`_
+* `Graphical designer`_
+* `Graphical widgets`_
+* `Graphical plotters`_
+* `Python bindings`_
+* `SDR devices`_
+* `Audio blocks`_
+* `GNU Radio support`_
+
+.. _`Pothos data-flow framework`: https://github.com/pothosware/pothos/wiki
+.. _`General blocks`: https://github.com/pothosware/pothos-blocks/wiki
+.. _`Comms/DSP blocks`: https://github.com/pothosware/pothos-comms/wiki
+.. _`Graphical designer`: https://github.com/pothosware/pothos-gui/wiki
+.. _`Graphical widgets`: https://github.com/pothosware/pothos-widgets/wiki
+.. _`Graphical plotters`: https://github.com/pothosware/pothos-plotters/wiki
+.. _`Python bindings`: https://github.com/pothosware/pothos-python/wiki
+.. _`SDR devices`: https://github.com/pothosware/pothos-sdr/wiki
+.. _`Audio blocks`: https://github.com/pothosware/pothos-audio/wiki
+.. _`GNU Radio support`: https://github.com/pothosware/gnuradio/wiki
+
+#####################################
+SDR hardware drivers
+#####################################
+
 * `RTL SDR device driver`_
 * `Blade RF device driver`_
 * `Hack RF device driver`_
@@ -23,18 +46,7 @@ Everything in the pre-built environment is built on top of freely available open
 * `OsmoSDR device driver`_
 * `Airspy device driver`_
 * `Miri SDR device driver`_
-* `MuparserX evaluator`_
-* `Spuce filter designer`_
 
-.. _`Pothos data-flow framework`: https://github.com/pothosware/pothos/wiki
-.. _`Pothos development GUI`: https://github.com/pothosware/pothos-gui/wiki
-.. _`Pothos display widgets`: https://github.com/pothosware/pothos-widgets/wiki
-.. _`Pothos SDR interface blocks`: https://github.com/pothosware/pothos-sdr/wiki
-.. _`Pothos communications toolkit`: https://github.com/pothosware/pothos-comms/wiki
-.. _`Poco C++ libraries`: http://pocoproject.org/
-.. _`GNU Radio processing blocks`: https://github.com/pothosware/gnuradio/wiki
-.. _`GrOsmoSDR source/sink blocks`: http://sdr.osmocom.org/trac/wiki/GrOsmoSDR
-.. _`Soapy SDR abstraction library`: https://github.com/pothosware/SoapySDR/wiki
 .. _`RTL SDR device driver`: http://sdr.osmocom.org/trac/wiki/rtl-sdr
 .. _`Blade RF device driver`: https://github.com/Nuand/bladeRF/wiki
 .. _`Hack RF device driver`: https://github.com/mossmann/hackrf/wiki
@@ -43,8 +55,60 @@ Everything in the pre-built environment is built on top of freely available open
 .. _`OsmoSDR device driver`: http://sdr.osmocom.org/trac/
 .. _`Airspy device driver`: http://airspy.com/
 .. _`Miri SDR device driver`: http://cgit.osmocom.org/libmirisdr/
+
+#####################################
+Soapy SDR support
+#####################################
+
+* `Soapy SDR abstraction library`_
+* `Remote access`_
+* `Audio devices`_
+* `Osmo support`_
+* `UHD support`_
+* `Blade RF support`_
+* `Hack RF support`_
+* `RTL-SDR support`_
+* `SDR Play support`_
+* `Red Pitaya support`_
+
+.. _`Soapy SDR abstraction library`: https://github.com/pothosware/SoapySDR/wiki
+.. _`Remote access`: https://github.com/pothosware/SoapyRemote/wiki
+.. _`Audio devices`: https://github.com/pothosware/SoapyAudio/wiki
+.. _`Osmo support`: https://github.com/pothosware/SoapyOsmo/wiki
+.. _`UHD support`: https://github.com/pothosware/SoapyUHD/wiki
+.. _`Blade RF support`: https://github.com/pothosware/SoapyBladeRF/wiki
+.. _`Hack RF support`: https://github.com/pothosware/SoapyHackRF/wiki
+.. _`RTL-SDR support`: https://github.com/pothosware/SoapyRTLSDR/wiki
+.. _`SDR Play support`: https://github.com/pothosware/SoapySDRPlay/wiki
+.. _`Red Pitaya support`: https://github.com/pothosware/SoapyRedPitaya/wiki
+
+#####################################
+GNU Radio applications
+#####################################
+
+* `VOLK kernels`_
+* `GNURadio & GRC`_
+* `GrOsmoSDR blocks`_
+* `GQRX radio GUI`_
+
+.. _`VOLK kernels`: http://libvolk.org/
+.. _`GNURadio & GRC`: http://gnuradio.org/redmine/projects/gnuradio/wiki
+.. _`GrOsmoSDR blocks`: http://sdr.osmocom.org/trac/wiki/GrOsmoSDR
+.. _`GQRX radio GUI`: http://gqrx.dk/
+
+#####################################
+Various dependencies
+#####################################
+
+* `ZeroMQ network library`_
+* `MuparserX evaluator`_
+* `Spuce filter designer`_
+* `Poco C++ libraries`_
+
+.. _`ZeroMQ network library`: http://zeromq.org/
 .. _`MuparserX evaluator`: http://muparserx.beltoforion.de/
 .. _`Spuce filter designer`: https://github.com/audiofilter/spuce/blob/master/README.md
+.. _`Poco C++ libraries`: http://pocoproject.org/
 
 **Note:** Additional hardware drivers can be easily included into the development environment
 provided they are already supported in Windows and have a Soapy SDR plugin module.
