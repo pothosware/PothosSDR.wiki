@@ -19,7 +19,7 @@ Download and install
 .. _`Downloads page`: http://downloads.myriadrf.org/builds/PothosSDR/
 .. _`Add PothosSDR to the system PATH`: http://i.imgur.com/pC9uKY6.png
 
-**Warning! PATH too long installer unable to modify PATH!**
+Note, some users may get the following message: **Warning! PATH too long installer unable to modify PATH!**
 There is a known issue with the NSIS installer where it cannot modify the PATH environment variable over a certain length. The workaround is to manually modify the PATH to contain the bin directory (example C:\\PothosSDR\\bin). A program like `Rapid Environment Editor`_ can make it easy to edit very long PATH environment variables.
 
 .. _`Rapid Environment Editor`: http://www.rapidee.com
