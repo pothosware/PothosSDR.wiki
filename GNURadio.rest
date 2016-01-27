@@ -93,20 +93,17 @@ As an **alternative** to the automatic instructions, we also provide manual inst
 Install dependencies (manual)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-**1) Install Cheetah templates**:
-::
+**1) Download Cheetah, OpenGL, PyGTK, WxPython, LXML, and Numpy wheel files for amd64**
 
-    C:\Python27\Scripts\pip.exe install cheetah
-
-**2) Download OpenGL, PyGTK, WxPython, LXML, and Numpy wheel files for amd64**
-
+* http://www.lfd.uci.edu/~gohlke/pythonlibs/#cheetah
 * http://www.lfd.uci.edu/~gohlke/pythonlibs/#pyopengl
 * http://www.lfd.uci.edu/~gohlke/pythonlibs/#pygtk
 * http://www.lfd.uci.edu/~gohlke/pythonlibs/#wxpython
 * http://www.lfd.uci.edu/~gohlke/pythonlibs/#lxml
 * http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy
 
-And install all wheel files with Pip:
+**2) And install all wheel files with Pip**
+
 ::
 
     C:\Python27\Scripts\pip.exe install <path to each whl file>
