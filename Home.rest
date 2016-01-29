@@ -15,7 +15,13 @@ and links to the source code for the various software packages.
 Interested in using GNURadio-companion and OsmoSDR source and sink blocks?
 Checkout the `GNURadio instructions page`_ for a step-by-step guide.
 
+**Bundle GQRX support:**
+The GQRX receiver software is bundled with the PothosSDR environment.
+Users can find a shortcut to the GQRX graphical application in the start menu.
+Checkout the `GQRX guide`_ for more details.
+
 .. _`GNURadio instructions page`: https://github.com/pothosware/PothosSDR/wiki/GNURadio
+.. _`GQRX guide`: https://github.com/pothosware/PothosSDR/wiki/GQRX
 .. _`sources wiki page`: https://github.com/pothosware/PothosSDR/wiki/Sources
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^

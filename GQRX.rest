@@ -1,0 +1,32 @@
+==================================================
+Bundled GQRX receiver software
+==================================================
+
+GQRX is a graphical SDR receiver application included with the PothosSDR environment.
+Learn more on the official `GQRX website`_.
+
+.. _`GQRX website`: http://gqrx.dk/
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Installation
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+**1) Install PothosSDR environment**
+
+Follow the download and install instructions from the `PothosSDR tutorial`_.
+We highly recommend following the "recognizing your device" instructions as well.
+The Pothos GUI instructions are optional, but they might be worth trying out.
+
+.. _`PothosSDR tutorial`: https://github.com/pothosware/PothosSDR/wiki/Tutorial
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Running GQRX
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Find GQRX shortcut in the start menu under PothosSDR:
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/gqrx_start_menu.png
+
+Use the devices menu to select an available SDR device:
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/images/gqrx_devices.png
