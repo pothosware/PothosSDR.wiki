@@ -11,7 +11,7 @@ Resources
 * `Developing new IP`_
 * `Blocks coding guide`_
 * `Bundled GNURadio`_
-* `Bundled GQRX SDR`_
+* `Bundled GQRX`_
 * `Help and support`_
 
 -----------------------------------------------------------------
@@ -35,4 +35,4 @@ Projects
 .. _`Help and support`: https://github.com/pothosware/pothos/wiki/Support
 .. _`GNU Radio support`: https://github.com/pothosware/gnuradio/wiki
 .. _`Bundled GNURadio`: https://github.com/pothosware/PothosSDR/wiki/GNURadio
-.. _`Bundled GQRX SDR`: https://github.com/pothosware/PothosSDR/wiki/GQRX
+.. _`Bundled GQRX`: https://github.com/pothosware/PothosSDR/wiki/GQRX
