@@ -7,7 +7,7 @@ Learn more on the official `GQRX website`_.
 To use GQRX, first follow the download and install instructions from the `PothosSDR tutorial`_.
 We highly recommend following the "recognizing your device" instructions as well.
 
-Next, find GQRX shortcut in the start menu under PothosSDR:
+Next, find GQRX shortcut in the start menu under "Pothos SDR environment":
 
 .. _`GQRX website`: http://gqrx.dk/
 .. _`PothosSDR tutorial`: https://github.com/pothosware/PothosSDR/wiki/Tutorial
