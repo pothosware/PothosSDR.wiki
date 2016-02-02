@@ -7,7 +7,7 @@ This allows the GNU Radio blocks to be used within the Pothos framework API and 
 However, with some additional python dependencies,
 users can use stock GNU Radio with the GNU Radio companion on a Windows OS.
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/bundled_gr_hackrf.png
+.. image:: https://cloud.githubusercontent.com/assets/6347325/12695075/b9435968-c742-11e5-81ce-38557dc55781.png
 
 .. contents:: Table of contents
 
