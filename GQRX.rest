@@ -12,7 +12,7 @@ Next, find GQRX shortcut in the start menu under "Pothos SDR environment":
 .. _`PothosSDR tutorial`: https://github.com/pothosware/PothosSDR/wiki/Tutorial
 
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/gqrx_start_menu.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/start_menu.png
 
 Use the devices menu to select an available SDR device:
 
