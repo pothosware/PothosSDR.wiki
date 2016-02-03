@@ -7,8 +7,6 @@ to start exploring and developing in the exciting ecosystem of open-source softw
 The development environment is a pre-built package based around the Pothos data-flow suite, and contains graphical design tools, GNU Radio signal processing blocks, and various drivers for hardware support.
 The goal is to help users to get started quickly without the need for downloading and compiling dozens of software packages.
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/start_menu.png
-
 **Whats in the development environment?**
 Checkout the `sources wiki page`_ for a list of available software in the pre-built environment
 and links to the source code for the various software packages.
@@ -21,6 +19,8 @@ Checkout the `GNURadio instructions page`_ for a step-by-step guide.
 The GQRX receiver software is bundled with the PothosSDR environment.
 Users can find a shortcut to the GQRX graphical application in the start menu.
 Checkout the `GQRX guide`_ for more details.
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/start_menu.png
 
 .. _`GNURadio instructions page`: https://github.com/pothosware/PothosSDR/wiki/GNURadio
 .. _`GQRX guide`: https://github.com/pothosware/PothosSDR/wiki/GQRX
