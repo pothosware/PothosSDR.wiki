@@ -3,16 +3,21 @@
 Resources
 -----------------------------------------------------------------
 
-* `Supported software`_
 * `Download installer`_
 * `Getting started`_
 * `Pothos GUI tutorial`_
 * `Demo applications`_
 * `Developing new IP`_
 * `Blocks coding guide`_
+* `Help and support`_
+
+-----------------------------------------------------------------
+Software
+-----------------------------------------------------------------
+
+* `Supported software`_
 * `Bundled GNURadio`_
 * `Bundled GQRX`_
-* `Help and support`_
 
 -----------------------------------------------------------------
 Projects
