@@ -2,7 +2,7 @@
 Bundled GQRX receiver software
 ==================================================
 
-`GQRX`_ is a graphical SDR receiver application included with the PothosSDR environment.
+`GQRX`_ is a graphical SDR receiver application included with the PothosSDR Windows installer.
 To use GQRX, first follow the download and install instructions from the `PothosSDR tutorial`_.
 We highly recommend following the "recognizing your device" instructions as well.
 
