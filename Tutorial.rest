@@ -16,7 +16,7 @@ Download and install
 * Run the installer and make **sure** to choose `Add PothosSDR to the system PATH`_
 * For the sake of simplicity, the tutorial uses an install path of C:\\PothosSDR
 
-.. _`Downloads page`: http://downloads.myriadrf.org/builds/PothosSDR/
+.. _`Downloads page`: http://downloads.myriadrf.org/builds/PothosSDR/?C=M;O=D
 .. _`Add PothosSDR to the system PATH`: http://i.imgur.com/pC9uKY6.png
 
 Note, some users may get the following message: **Warning! PATH too long installer unable to modify PATH!**
