@@ -29,7 +29,7 @@ Projects
 
 .. _`Home`: https://github.com/pothosware/PothosSDR/wiki
 .. _`Supported software`: https://github.com/pothosware/PothosSDR/wiki/Sources
-.. _`Download installer`: http://downloads.myriadrf.org/builds/PothosSDR/
+.. _`Download installer`: http://downloads.myriadrf.org/builds/PothosSDR/?C=M;O=D
 .. _`Getting started`: https://github.com/pothosware/PothosSDR/wiki/Tutorial
 .. _`Pothos GUI tutorial`: https://github.com/pothosware/pothos-gui/wiki/Tutorial
 .. _`Developing new IP`: https://github.com/pothosware/PothosSDR/wiki/Development
