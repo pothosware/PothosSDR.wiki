@@ -55,7 +55,7 @@ A copy of Zadig is included in the start menu shorcuts for the development envir
 
 .. _`Zadig`: http://zadig.akeo.ie/
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/start_menu.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/zadig_use2.png
 
 ###############################
 Device specific utilities
