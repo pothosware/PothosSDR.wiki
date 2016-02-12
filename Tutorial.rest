@@ -15,14 +15,21 @@ Download and install
 * Grab the most recent copy of the PothosSDR.exe installer from the `Downloads page`_
 * Run the installer and make **sure** to choose `Add PothosSDR to the system PATH`_
 * For the sake of simplicity, the tutorial uses an install path of C:\\PothosSDR
+* Install `Visual Studio 2010 x64 Runtime`_ if not already present on your system.
 
 .. _`Downloads page`: http://downloads.myriadrf.org/builds/PothosSDR/?C=M;O=D
 .. _`Add PothosSDR to the system PATH`: http://i.imgur.com/pC9uKY6.png
+.. _`Visual Studio 2010 x64 Runtime`: https://www.microsoft.com/en-us/download/details.aspx?id=13523
 
-Note, some users may get the following message: **Warning! PATH too long installer unable to modify PATH!**
+**Note 1**: Some users may get the following message: **Warning! PATH too long installer unable to modify PATH!**
 There is a known issue with the NSIS installer where it cannot modify the PATH environment variable over a certain length. The workaround is to manually modify the PATH to contain the bin directory (example C:\\PothosSDR\\bin). A program like `Rapid Environment Editor`_ can make it easy to edit very long PATH environment variables.
 
 .. _`Rapid Environment Editor`: http://www.rapidee.com
+
+**Note 2**: Some of the pre-built DLLs used to build this environment (such as pthreads)
+require the `Visual Studio 2010 x64 Runtime`_  to be installed.
+This is a very small package and many systems will already have it installed.
+If you get an error about "msvcr110.dll", this missing runtime is probably the cause.
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Recognizing your device
