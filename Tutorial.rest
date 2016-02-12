@@ -51,11 +51,11 @@ Notes for USB devices
 USB-based SDR devices typically use libusb.
 The first thing to do for a USB device is to make it available under libusb using `Zadig`_.
 Simply attach your SDR device via USB and run Zadig on every unrecognized device.
-A copy of Zadig is included in the root of the development environment.
+A copy of Zadig is included in the start menu shorcuts for the development environment.
 
 .. _`Zadig`: http://zadig.akeo.ie/
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/zadig_use.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/start_menu.png
 
 ###############################
 Device specific utilities
