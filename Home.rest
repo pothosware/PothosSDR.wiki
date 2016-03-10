@@ -20,11 +20,17 @@ The GQRX receiver software is bundled with the PothosSDR environment.
 Users can find a shortcut to the GQRX graphical application in the start menu.
 Checkout the `GQRX guide`_ for more details.
 
+**Bundled CubicSDR support:**
+The `CubicSDR`_ receiver software is bundled with the PothosSDR environment.
+Users can find a shortcut to the CubicSDR graphical application in the start menu.
+However, this is only available for the MSVC 2015 version of the installer.
+
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/start_menu.png
 
 .. _`GNURadio instructions page`: https://github.com/pothosware/PothosSDR/wiki/GNURadio
 .. _`GQRX guide`: https://github.com/pothosware/PothosSDR/wiki/GQRX
 .. _`sources wiki page`: https://github.com/pothosware/PothosSDR/wiki/Sources
+.. _`CubicSDR`: http://cubicsdr.com/
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 About the Pothos project
