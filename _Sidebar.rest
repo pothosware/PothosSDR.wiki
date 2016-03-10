@@ -18,6 +18,7 @@ Software
 * `Supported software`_
 * `Bundled GNURadio`_
 * `Bundled GQRX`_
+* `Bundled CubicSDR`_
 
 -----------------------------------------------------------------
 Projects
@@ -41,3 +42,4 @@ Projects
 .. _`GNU Radio support`: https://github.com/pothosware/gnuradio/wiki
 .. _`Bundled GNURadio`: https://github.com/pothosware/PothosSDR/wiki/GNURadio
 .. _`Bundled GQRX`: https://github.com/pothosware/PothosSDR/wiki/GQRX
+.. _`Bundled CubicSDR`: http://cubicsdr.com/
