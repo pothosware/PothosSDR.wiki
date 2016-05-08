@@ -110,11 +110,17 @@ Various dependencies
 * `MuparserX evaluator`_
 * `Spuce filter designer`_
 * `Poco C++ libraries`_
+* `Boost C++ libraries`_
+* `Qt5 graphics library`_
+* `Wx widgets library`_
 
 .. _`ZeroMQ network library`: http://zeromq.org/
 .. _`MuparserX evaluator`: http://muparserx.beltoforion.de/
 .. _`Spuce filter designer`: https://github.com/audiofilter/spuce/blob/master/README.md
 .. _`Poco C++ libraries`: http://pocoproject.org/
+.. _`Boost C++ libraries`: http://www.boost.org/
+.. _`Qt5 graphics library`: https://www.qt.io/download-open-source/
+.. _`Wx widgets library`: https://www.wxwidgets.org/
 
 **Note:** Additional hardware drivers can be easily included into the development environment
 provided they are already supported in Windows and have a Soapy SDR plugin module.
