@@ -56,7 +56,7 @@ SDR hardware drivers
 .. _`OsmoSDR device driver`: http://sdr.osmocom.org/trac/
 .. _`Airspy device driver`: http://airspy.com/
 .. _`Miri SDR device driver`: http://cgit.osmocom.org/libmirisdr/
-.. _`Lime Suite device driver`: https://github.com/myriadrf/LimeSuite
+.. _`Lime Suite device driver`: https://myriadrf.org/projects/lime-suite/
 
 #####################################
 Soapy SDR support
