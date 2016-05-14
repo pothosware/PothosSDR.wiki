@@ -84,7 +84,7 @@ Soapy SDR support
 .. _`RTL-SDR support`: https://github.com/pothosware/SoapyRTLSDR/wiki
 .. _`SDR Play support`: https://github.com/pothosware/SoapySDRPlay/wiki
 .. _`Red Pitaya support`: https://github.com/pothosware/SoapyRedPitaya/wiki
-.. _`Lime Suite support`: https://github.com/myriadrf/LimeSuite
+.. _`Lime Suite support`: https://myriadrf.org/projects/lime-suite/
 
 #####################################
 GNU Radio applications
