@@ -72,8 +72,8 @@ In addition, users can create and use blocks written in the Python programming l
 Read more about creating Python processing blocks on the `Python toolkit wiki`_.
 
 **Additional dependencies:** The development environment comes pre-built with python bindings,
-however in addition to the compiler, users must install `Python 3.4`_ and `numpy`_.
-Make sure to choose the 64-bit Python 3.4 installers both Python and numpy.
+however in addition to the compiler, users must install `Python 3.5`_ and `numpy`_.
+Make sure to choose the 64-bit Python 3.5 installers both Python and numpy.
 The wheel installation file for numpy can be installed with the Python pip utility.
 
 .. _`Python 3.4`: https://www.python.org/downloads/
