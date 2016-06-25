@@ -22,7 +22,7 @@ Download and install
 .. _`Visual Studio 2010 x64 Runtime`: https://www.microsoft.com/en-us/download/details.aspx?id=13523
 
 **Note 1**: Some users may get the following message: **Warning! PATH too long installer unable to modify PATH!**
-There is a known issue with the NSIS installer where it cannot modify the PATH environment variable over a certain length. The workaround is to manually modify the PATH to contain the bin directory (example C:\\PothosSDR\\bin). A program like `Rapid Environment Editor`_ can make it easy to edit very long PATH environment variables.
+There is a known issue with the NSIS installer where it cannot modify the PATH environment variable over a certain length. The workaround is to manually modify the PATH to contain the bin directory (example C:\\PothosSDR\\bin). A program like `Rapid Environment Editor`_ can make it easy to edit very long PATH environment variables.  The default installation path on Windows 10 is no longer c:\\PothosSDR\\bin, but rather C:\\Program Files\\PothosSDRbin
 
 .. _`Rapid Environment Editor`: http://www.rapidee.com
 
