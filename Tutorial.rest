@@ -31,6 +31,7 @@ require the `Visual Studio 2010 x64 Runtime`_  to be installed.
 This is a very small package and many systems will already have it installed.
 If you get an error about "msvcr110.dll", this missing runtime is probably the cause.
 **Note 3**: If the path variable is not correct, then some of the blocks may not be available once you launch Pothos GUI.
+
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Recognizing your device
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
