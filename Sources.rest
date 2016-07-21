@@ -108,6 +108,8 @@ GNU Radio applications
 Various dependencies
 #####################################
 
+* `Pthreads win32 library`_
+* `LibUSB 1.0 library`_
 * `ZeroMQ network library`_
 * `MuparserX evaluator`_
 * `Spuce filter designer`_
@@ -115,7 +117,10 @@ Various dependencies
 * `Boost C++ libraries`_
 * `Qt5 graphics library`_
 * `Wx widgets library`_
+* `PortAudio library`_
 
+.. _`Pthreads win32 library`: https://www.sourceware.org/pthreads-win32/
+.. _`LibUSB 1.0 library`: https://github.com/libusb/libusb/wiki
 .. _`ZeroMQ network library`: http://zeromq.org/
 .. _`MuparserX evaluator`: http://muparserx.beltoforion.de/
 .. _`Spuce filter designer`: https://github.com/audiofilter/spuce/blob/master/README.md
@@ -123,6 +128,7 @@ Various dependencies
 .. _`Boost C++ libraries`: http://www.boost.org/
 .. _`Qt5 graphics library`: https://www.qt.io/download-open-source/
 .. _`Wx widgets library`: https://www.wxwidgets.org/
+.. _`PortAudio library`: http://www.portaudio.com/
 
 **Note:** Additional hardware drivers can be easily included into the development environment
 provided they are already supported in Windows and have a Soapy SDR plugin module.
