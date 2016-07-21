@@ -74,6 +74,7 @@ Soapy SDR support
 * `Red Pitaya support`_
 * `Lime Suite support`_
 * `S9C-ExtIO support`_
+* `RxTools utilities`_
 
 .. _`Soapy SDR abstraction library`: https://github.com/pothosware/SoapySDR/wiki
 .. _`Remote access`: https://github.com/pothosware/SoapyRemote/wiki
@@ -87,6 +88,7 @@ Soapy SDR support
 .. _`Red Pitaya support`: https://github.com/pothosware/SoapyRedPitaya/wiki
 .. _`Lime Suite support`: https://myriadrf.org/projects/lime-suite/
 .. _`S9C-ExtIO support`: https://github.com/jocover/SoapyS9C-ExtIO
+.. _`RxTools utilities`: https://github.com/rxseger/rx_tools/
 
 #####################################
 GNU Radio applications
