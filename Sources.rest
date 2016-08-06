@@ -98,12 +98,14 @@ GNU Radio applications
 * `GNURadio & GRC`_
 * `GrOsmoSDR blocks`_
 * `Gr-RDS blocks`_
+* `Gr-DRM blocks`_
 * `GQRX receiver GUI`_
 
 .. _`VOLK kernels`: http://libvolk.org/
 .. _`GNURadio & GRC`: http://gnuradio.org/redmine/projects/gnuradio/wiki
 .. _`GrOsmoSDR blocks`: http://sdr.osmocom.org/trac/wiki/GrOsmoSDR
 .. _`Gr-RDS blocks`: https://github.com/bastibl/gr-rds.git
+.. _`Gr-DRM blocks`: https://github.com/kit-cel/gr-drm.git
 .. _`GQRX receiver GUI`: http://gqrx.dk/
 
 #####################################
@@ -120,6 +122,9 @@ Various dependencies
 * `Qt5 graphics library`_
 * `Wx widgets library`_
 * `PortAudio library`_
+* `CppUnit test library`_
+* `FAAC audio library`_
+* `FAAD2 audio library`_
 
 .. _`Pthreads win32 library`: https://www.sourceware.org/pthreads-win32/
 .. _`LibUSB 1.0 library`: https://github.com/libusb/libusb/wiki
@@ -131,6 +136,9 @@ Various dependencies
 .. _`Qt5 graphics library`: https://www.qt.io/download-open-source/
 .. _`Wx widgets library`: https://www.wxwidgets.org/
 .. _`PortAudio library`: http://www.portaudio.com/
+.. _`CppUnit test library`: https://sourceforge.net/projects/cppunit/
+.. _`FAAC audio library`: http://www.audiocoding.com/faac.html
+.. _`FAAD2 audio library`: http://www.audiocoding.com/faad2.html
 
 **Note:** Additional hardware drivers can be easily included into the development environment
 provided they are already supported in Windows and have a Soapy SDR plugin module.
