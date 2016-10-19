@@ -68,7 +68,7 @@ To use portaudio you first need to edit config in %appdata%/.gnuradio/config.con
     [audio]
     audio_module = portaudio
 
-no lets check and see if the config was loaded
+Now let's check and see if the config was loaded.
 
 First check if PothosSDR Prefix exist: 
 ::
@@ -80,7 +80,7 @@ you should get something like this:
 
     C:\Program Files\PothosSDR
 
-now check if config got loaded
+now check if config got loaded:
 ::
 
     python -c "from gnuradio import gr; print gr.prefs().to_string()"
@@ -134,7 +134,7 @@ Now just open config.conf (if the file doesn't exist create it) in you favourite
     [audio]
     audio_module = portaudio
 
-Save the file and run gnuradio 
+Save the file and run GNURadio.
 
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
