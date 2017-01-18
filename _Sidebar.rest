@@ -39,7 +39,7 @@ Projects
 .. _`Pothos project home`: https://github.com/pothosware/pothos/wiki
 .. _`Soapy SDR project`: https://github.com/pothosware/SoapySDR/wiki
 .. _`Help and support`: https://github.com/pothosware/pothos/wiki/Support
-.. _`GNU Radio support`: https://github.com/pothosware/gnuradio/wiki
+.. _`GNU Radio support`: https://github.com/pothosware/gr-pothos/wiki
 .. _`Bundled GNURadio`: https://github.com/pothosware/PothosSDR/wiki/GNURadio
 .. _`Bundled GQRX`: https://github.com/pothosware/PothosSDR/wiki/GQRX
 .. _`Bundled CubicSDR`: http://cubicsdr.com/
