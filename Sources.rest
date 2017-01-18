@@ -32,7 +32,7 @@ Pothos framework and toolkits
 .. _`Python bindings`: https://github.com/pothosware/pothos-python/wiki
 .. _`SDR devices`: https://github.com/pothosware/pothos-sdr/wiki
 .. _`Audio blocks`: https://github.com/pothosware/pothos-audio/wiki
-.. _`GNU Radio support`: https://github.com/pothosware/gnuradio/wiki
+.. _`GNU Radio support`: https://github.com/pothosware/gr-pothos/wiki
 
 #####################################
 SDR hardware drivers
