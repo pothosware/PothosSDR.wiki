@@ -27,6 +27,7 @@ Projects
 * `Pothos project home`_
 * `Soapy SDR project`_
 * `GNU Radio support`_
+* `GRC Exe Launcher`_
 
 .. _`Home`: https://github.com/pothosware/PothosSDR/wiki
 .. _`Supported software`: https://github.com/pothosware/PothosSDR/wiki/Sources
@@ -43,3 +44,4 @@ Projects
 .. _`Bundled GNURadio`: https://github.com/pothosware/PothosSDR/wiki/GNURadio
 .. _`Bundled GQRX`: https://github.com/pothosware/PothosSDR/wiki/GQRX
 .. _`Bundled CubicSDR`: http://cubicsdr.com/
+.. _`GRC Exe Launcher`: https://github.com/pothosware/gnuradio-companion-exe
