@@ -1,4 +1,11 @@
 * `Home`_
+* `Pothos Home`_
+* `Soapy Home`_
+
+.. _`Home`: https://github.com/pothosware/PothosSDR/wiki
+.. _`Pothos Home`: https://github.com/pothosware/pothos/wiki
+.. _`Soapy Home`: https://github.com/pothosware/SoapySDR/wiki
+
 -----------------------------------------------------------------
 Resources
 -----------------------------------------------------------------
@@ -29,7 +36,6 @@ Projects
 * `GNU Radio support`_
 * `GRC Exe Launcher`_
 
-.. _`Home`: https://github.com/pothosware/PothosSDR/wiki
 .. _`Supported software`: https://github.com/pothosware/PothosSDR/wiki/Sources
 .. _`Download installer`: http://downloads.myriadrf.org/builds/PothosSDR/?C=M;O=D
 .. _`Getting started`: https://github.com/pothosware/PothosSDR/wiki/Tutorial
