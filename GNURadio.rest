@@ -36,6 +36,10 @@ Installation instructions
 This is a 64-bit installer and GNU Radio requires the 64-bit version of Python 2.7.
 Look for the "Windows x86-64 MSI installer" on the `python downloads page`_.
 
+**Note:** If you choose to customize the python install options,
+make sure that the "register extension" box is checked.
+This tells the installer how to find Python at runtime through the windows registry.
+
 .. _`python downloads page`: https://www.python.org/downloads/windows/
 
 **2) Install PothosSDR environment**
