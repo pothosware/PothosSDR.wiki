@@ -78,7 +78,7 @@ The wheel installation file for numpy can be installed with the Python pip utili
 
 .. _`Python 3.5`: https://www.python.org/downloads/
 .. _`numpy`: http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy
-.. _`Python toolkit wiki`: https://github.com/pothosware/pothos-python/wiki
+.. _`Python toolkit wiki`: https://github.com/pothosware/PothosPython/wiki
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Hardware support modules

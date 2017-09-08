@@ -204,7 +204,7 @@ Supporting this project relies on community help to test the installer and to re
 Reporting problems
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Found a bug? having a problem? Let us know: https://github.com/pothosware/pothos/wiki/Support
+Found a bug? having a problem? Let us know: https://github.com/pothosware/PothosCore/wiki/Support
 
 If you think the bug is narrowed down to a specific software package,
 post an issue to the `PothosSDR issue tracker`_ and to the relevant package's issue tracker as well.

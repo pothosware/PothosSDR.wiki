@@ -23,15 +23,15 @@ Pothos framework and toolkits
 * `Audio blocks`_
 * `GNU Radio support`_
 
-.. _`Pothos data-flow framework`: https://github.com/pothosware/pothos/wiki
-.. _`General blocks`: https://github.com/pothosware/pothos-blocks/wiki
-.. _`Comms/DSP blocks`: https://github.com/pothosware/pothos-comms/wiki
-.. _`Graphical designer`: https://github.com/pothosware/pothos-gui/wiki
-.. _`Graphical widgets`: https://github.com/pothosware/pothos-widgets/wiki
-.. _`Graphical plotters`: https://github.com/pothosware/pothos-plotters/wiki
-.. _`Python bindings`: https://github.com/pothosware/pothos-python/wiki
-.. _`SDR devices`: https://github.com/pothosware/pothos-sdr/wiki
-.. _`Audio blocks`: https://github.com/pothosware/pothos-audio/wiki
+.. _`Pothos data-flow framework`: https://github.com/pothosware/PothosCore/wiki
+.. _`General blocks`: https://github.com/pothosware/PothosBlocks/wiki
+.. _`Comms/DSP blocks`: https://github.com/pothosware/PothosComms/wiki
+.. _`Graphical designer`: https://github.com/pothosware/PothosFlow/wiki
+.. _`Graphical widgets`: https://github.com/pothosware/PothosWidgets/wiki
+.. _`Graphical plotters`: https://github.com/pothosware/PothosPlotters/wiki
+.. _`Python bindings`: https://github.com/pothosware/PothosPython/wiki
+.. _`SDR devices`: https://github.com/pothosware/PothosSoapy/wiki
+.. _`Audio blocks`: https://github.com/pothosware/PothosAudio/wiki
 .. _`GNU Radio support`: https://github.com/pothosware/gr-pothos/wiki
 
 #####################################
@@ -144,4 +144,4 @@ Various dependencies
 provided they are already supported in Windows and have a Soapy SDR plugin module.
 Please `Contact us`_ about your hardware if you are interested.
 
-.. _`Contact us`: https://github.com/pothosware/pothos/wiki/Support
+.. _`Contact us`: https://github.com/pothosware/PothosCore/wiki/Support

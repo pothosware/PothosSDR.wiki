@@ -122,7 +122,7 @@ Device arguments are key/value pairs used to identify a specific device.
 If this is the only SDR device on the system, then empty brackets "{}" will suffice.
 Read more about the block properties on the `SDR blocks tutorial`_.
 
-.. _`SDR blocks tutorial`: https://github.com/pothosware/pothos-sdr/wiki/Tutorial
+.. _`SDR blocks tutorial`: https://github.com/pothosware/PothosSoapy/wiki/Tutorial
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/properties_panel.png
 
@@ -149,6 +149,6 @@ Further reading
 * Interested in creating custom processing blocks or driver development?
   Checkout the `Developing IP wiki page`_.
 
-.. _`Pothos GUI tutorial`: https://github.com/pothosware/pothos-gui/wiki/Tutorial
-.. _`Pothos demos wiki page`: https://github.com/pothosware/pothos-demos/wiki
+.. _`Pothos GUI tutorial`: https://github.com/pothosware/PothosFlow/wiki/Tutorial
+.. _`Pothos demos wiki page`: https://github.com/pothosware/PothosDemos/wiki
 .. _`Developing IP wiki page`: https://github.com/pothosware/PothosSDR/wiki/Development

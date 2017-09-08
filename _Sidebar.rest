@@ -3,7 +3,7 @@
 * `Soapy Home`_
 
 .. _`Home`: https://github.com/pothosware/PothosSDR/wiki
-.. _`Pothos Home`: https://github.com/pothosware/pothos/wiki
+.. _`Pothos Home`: https://github.com/pothosware/PothosCore/wiki
 .. _`Soapy Home`: https://github.com/pothosware/SoapySDR/wiki
 
 -----------------------------------------------------------------
@@ -39,13 +39,13 @@ Projects
 .. _`Supported software`: https://github.com/pothosware/PothosSDR/wiki/Sources
 .. _`Download installer`: http://downloads.myriadrf.org/builds/PothosSDR/?C=M;O=D
 .. _`Getting started`: https://github.com/pothosware/PothosSDR/wiki/Tutorial
-.. _`Pothos GUI tutorial`: https://github.com/pothosware/pothos-gui/wiki/Tutorial
+.. _`Pothos GUI tutorial`: https://github.com/pothosware/PothosFlow/wiki/Tutorial
 .. _`Developing new IP`: https://github.com/pothosware/PothosSDR/wiki/Development
-.. _`Demo applications`: https://github.com/pothosware/pothos-demos/wiki
+.. _`Demo applications`: https://github.com/pothosware/PothosDemos/wiki
 .. _`Blocks coding guide`: https://github.com/pothosware/pothos-library/wiki/BlocksCodingGuide 
-.. _`Pothos project home`: https://github.com/pothosware/pothos/wiki
+.. _`Pothos project home`: https://github.com/pothosware/PothosCore/wiki
 .. _`Soapy SDR project`: https://github.com/pothosware/SoapySDR/wiki
-.. _`Help and support`: https://github.com/pothosware/pothos/wiki/Support
+.. _`Help and support`: https://github.com/pothosware/PothosCore/wiki/Support
 .. _`GNU Radio support`: https://github.com/pothosware/gr-pothos/wiki
 .. _`Bundled GNURadio`: https://github.com/pothosware/PothosSDR/wiki/GNURadio
 .. _`Bundled GQRX`: https://github.com/pothosware/PothosSDR/wiki/GQRX
