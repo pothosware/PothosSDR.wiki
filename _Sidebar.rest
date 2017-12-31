@@ -12,7 +12,7 @@ Resources
 
 * `Download installer`_
 * `Getting started`_
-* `Pothos GUI tutorial`_
+* `Pothos Flow tutorial`_
 * `Demo applications`_
 * `Developing new IP`_
 * `Blocks coding guide`_
@@ -39,7 +39,7 @@ Projects
 .. _`Supported software`: https://github.com/pothosware/PothosSDR/wiki/Sources
 .. _`Download installer`: http://downloads.myriadrf.org/builds/PothosSDR/?C=M;O=D
 .. _`Getting started`: https://github.com/pothosware/PothosSDR/wiki/Tutorial
-.. _`Pothos GUI tutorial`: https://github.com/pothosware/PothosFlow/wiki/Tutorial
+.. _`Pothos Flow tutorial`: https://github.com/pothosware/PothosFlow/wiki/Tutorial
 .. _`Developing new IP`: https://github.com/pothosware/PothosSDR/wiki/Development
 .. _`Demo applications`: https://github.com/pothosware/PothosDemos/wiki
 .. _`Blocks coding guide`: https://github.com/pothosware/pothos-library/wiki/BlocksCodingGuide 
