@@ -2,7 +2,7 @@
 Pothos SDR environment tutorial
 ==================================================
 
-This tutorial will guide users through downloading and installing the pre-built Windows Pothos SDR development environment. Users will make sure that their SDR devices are installed properly and can communicate with the environment. And finally, the tutorial will cover building a simple visualization application in the Pothos GUI. Lets get started!
+This tutorial will guide users through downloading and installing the pre-built Windows Pothos SDR development environment. Users will make sure that their SDR devices are installed properly and can communicate with the environment. And finally, the tutorial will cover building a simple visualization application in the Pothos Flow. Lets get started!
 
 .. contents:: Table of contents
 
@@ -79,13 +79,13 @@ it can be instantiated using the same discovered key/value identifiers:
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/soapy_make.png
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Launch Pothos GUI
+Launch Pothos Flow
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Lets get started by visualizing sample data from the SDR device!
 
-Launch the Pothos GUI from the start menu or Desktop short-cut (this was an installer option).
-Or open C:\\PothosSDR\\bin in the windows explorer and double click on the PothosGui.exe launcher:
+Launch Pothos Flow from the start menu or Desktop short-cut (this was an installer option).
+Or open C:\\PothosSDR\\bin in the windows explorer and double click on the PothosFlow.exe launcher:
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSDR/images/pothos_launch.png
 
@@ -93,9 +93,9 @@ Or open C:\\PothosSDR\\bin in the windows explorer and double click on the Potho
 Potential warnings
 ###############################
 
-* Users may get a warning about firewall rules when launching the Pothos GUI.
+* Users may get a warning about firewall rules when launching the Pothos Flow.
   The GUI launches various sub-processes and communicates with them over TCP.
-  Make sure to allow the firewall exception for Pothos GUI for proper operation.
+  Make sure to allow the firewall exception for Pothos Flow for proper operation.
 * Pothos may print an initialization error about loading the Python support module.
   This is a harmless error that happens when the Python environment is not installed.
   To create and use Python-based processing IP, read more in the development section.
@@ -142,13 +142,13 @@ Further reading
 
 .. image:: http://i.imgur.com/tNFnezY.png
 
-* Checkout the `Pothos GUI tutorial`_ to learn about instantiating and connecting blocks,
+* Checkout the `Pothos Flow tutorial`_ to learn about instantiating and connecting blocks,
   inserting graphical widgets, and much more.
 * Looking for example topologies and demonstration applications?
   Checkout projects on the `Pothos demos wiki page`_.
 * Interested in creating custom processing blocks or driver development?
   Checkout the `Developing IP wiki page`_.
 
-.. _`Pothos GUI tutorial`: https://github.com/pothosware/PothosFlow/wiki/Tutorial
+.. _`Pothos Flow tutorial`: https://github.com/pothosware/PothosFlow/wiki/Tutorial
 .. _`Pothos demos wiki page`: https://github.com/pothosware/PothosDemos/wiki
 .. _`Developing IP wiki page`: https://github.com/pothosware/PothosSDR/wiki/Development
