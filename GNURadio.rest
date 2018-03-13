@@ -22,10 +22,6 @@ Notes about the installer
   Users developing C++ GR blocks will need boost development files.
 * GnuRadio is build against Python2.7.
   We will probably switch to Python3 when its officially supported.
-* GrQtGUI is not included in the installer.
-  Pothos GUI and plotters are based around Qt5,
-  and the PothosSDR installer includes Qt5 runtime.
-  We will be able to build GrQtGUI when GNU Radio switches to Qt5. 
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Installation instructions
