@@ -4,12 +4,6 @@ Pothos SDR dev environment
 
 The Pothos SDR development environment makes it easy for Windows users
 to start exploring and developing in the exciting ecosystem of open-source software-defined radio.
-The development environment is a pre-built package based around the Pothos data-flow suite, and contains graphical design tools, GNU Radio signal processing blocks, and various drivers for hardware support.
-The goal is to help users to get started quickly without the need for downloading and compiling dozens of software packages.
-
-**Whats in the development environment?**
-Checkout the `sources wiki page`_ for a list of available software in the pre-built environment
-and links to the source code for the various software packages.
 
 **GNURadio/GRC/OsmoSDR users:**
 Interested in using GNURadio-companion and OsmoSDR source and sink blocks?
