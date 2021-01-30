@@ -17,7 +17,7 @@ Notes about the installer
 
 * The installer is built for 64-bit Windows (amd64).
 * The build configuration is RelWithDebInfo (compatible with Release mode builds).
-* We provide installers for development with MSVC 2015
+* We provide installers for development with MSVC 2019
 * Boost runtime DLLs are included with the installer.
   Users developing C++ GR blocks will need boost development files.
 * GnuRadio is build against Python3.9
@@ -181,7 +181,6 @@ The PothosSDR installer does not provide a complete development environment.
 You will also need the following to develop GNU Radio blocks:
 
 * CMake: https://cmake.org/download/
-* Swigwin: http://www.swig.org/download.html
 * MSVC (match the installer's version)
 * Boost development files: http://sourceforge.net/projects/boost/files/boost-binaries/
 
