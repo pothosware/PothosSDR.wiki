@@ -20,16 +20,15 @@ Notes about the installer
 * We provide installers for development with MSVC 2015
 * Boost runtime DLLs are included with the installer.
   Users developing C++ GR blocks will need boost development files.
-* GnuRadio is build against Python2.7.
-  We will probably switch to Python3 when its officially supported.
+* GnuRadio is build against Python3.9
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Installation instructions
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-**1) Install Python2.7 for amd64**
+**1) Install Python3.9 for amd64**
 
-This is a 64-bit installer and GNU Radio requires the 64-bit version of Python 2.7.
+This is a 64-bit installer and GNU Radio requires the 64-bit version of Python 3.9.
 Look for the "Windows x86-64 MSI installer" on the `python downloads page`_.
 
 **Note:** If you choose to customize the python install options,
@@ -241,20 +240,20 @@ Several environment variables must be set in order to use GNURadio runtime, comp
 * Follow the notes about setting the **PATH** from the `tutorial`_.
 * The installer should also automatically set the **PYTHONPATH**.
   If not, manually set the **PYTHONPATH** to include the GNURadio modules,
-  typically this is "C:/Program Files/PothosSDR/lib/python2.7/site-packages".
+  typically this is "C:/Program Files/PothosSDR/lib/python3.9/site-packages".
 
 .. _`tutorial`: https://github.com/pothosware/PothosSDR/wiki/Tutorial
 
 Make sure that the installer's python path shows up in the following list:
 ::
 
-    C:\Python27\python.exe -c "import sys; print('\n'.join(sys.path))"
+    C:\Python39\python.exe -c "import sys; print('\n'.join(sys.path))"
 
 Make sure the following commands work before continuing:
 ::
 
     gnuradio-config-info.exe
-    C:\Python27\python.exe -c "from gnuradio import gr"
+    C:\Python39\python.exe -c "from gnuradio import gr"
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Install dependencies (automatic)
@@ -272,7 +271,7 @@ Some dependencies make modifications to the system PATH,
 and require that you close the terminal and re-run the script:
 ::
 
-    C:\Python27\python.exe GNURadioHelper.py
+    C:\Python39\python.exe GNURadioHelper.py
 
 As an **alternative** to the automatic instructions, we also provide manual instructions below.
 
@@ -280,34 +279,28 @@ As an **alternative** to the automatic instructions, we also provide manual inst
 Install dependencies (manual)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-**1) Download Cheetah, OpenGL, PyGTK, WxPython, LXML, and Numpy wheel files for amd64**
-
-* http://www.lfd.uci.edu/~gohlke/pythonlibs/#cheetah
-* http://www.lfd.uci.edu/~gohlke/pythonlibs/#pyopengl
-* http://www.lfd.uci.edu/~gohlke/pythonlibs/#pygtk
-* http://www.lfd.uci.edu/~gohlke/pythonlibs/#wxpython
-* http://www.lfd.uci.edu/~gohlke/pythonlibs/#lxml
-* http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy
-
-**2) And install all wheel files with Pip**
+**1) Install most packages with pip**
 
 ::
 
-    C:\Python27\Scripts\pip.exe install <path to each whl file>
+    C:\Python39\Scripts\pip.exe install PyQt5 numpy mako pyyaml
 
-**3) Install GTK+ Runtime for 64-bit**
 
-Download and install the 64-bit GTK+ runtime, make sure it matches the PyGTK version number:
-http://lvserver.ugent.be/gtk-win64/gtk2-runtime/
+**2) Install pygtk with pip**
 
-**4) A quick import test**
+Build your own pygtk with https://github.com/wingtk/gvsbuild or use the pre-built wheel and install with pip:
+
+::
+
+    C:\Python39\Scripts\pip.exe install http://downloads.myriadrf.org/binaries/python39_amd64/PothosSDRPyGTK-2021.1.21-cp39-cp39-win_amd64.whl
+
+**3) A quick import test**
 
 Make sure the following import tests work before continuing:
 ::
 
-    C:\Python27\python.exe -c "import Cheetah"
-    C:\Python27\python.exe -c "import OpenGL"
-    C:\Python27\python.exe -c "import gtk"
-    C:\Python27\python.exe -c "import wx"
-    C:\Python27\python.exe -c "import lxml"
-    C:\Python27\python.exe -c "import numpy"
+    C:\Python39\python.exe -c "import PyQt5"
+    C:\Python39\python.exe -c "import numpy"
+    C:\Python39\python.exe -c "import mako"
+    C:\Python39\python.exe -c "import yaml"
+    C:\Python39\python.exe -c "import gi; from gi.repository import Gtk"
